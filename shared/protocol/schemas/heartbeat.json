@@ -1,0 +1,9 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "heartbeat.json",
+    "title": "heartbeat",
+    "description": "Client -> server: 15s keepalive ping (Req 4.5). No payload fields.",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+}

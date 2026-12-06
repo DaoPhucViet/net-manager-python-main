@@ -1,0 +1,38 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "login_response.json",
+    "title": "login_response",
+    "description": "Server -> client: result of a login_request (Req 7.2, 7.3, 7.4). Optional fields are populated only when ok=true; reason is populated only when ok=false.",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+        "ok": {
+            "type": "boolean",
+            "description": "True when authentication and session start both succeeded."
+        },
+        "reason": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Failure reason, e.g. 'invalid_credentials', 'locked', 'deposit_required'."
+        },
+        "maphien": {
+            "type": "integer",
+            "description": "Primary key of the PHIENCHOI row created on success."
+        },
+        "dongiagio": {
+            "type": "number",
+            "description": "Frozen hourly rate for this session (BANGGIA.DONGIAGIO)."
+        },
+        "sodu": {
+            "type": "number",
+            "description": "Customer balance after session start (KHACHHANG.SODU)."
+        },
+        "hoten": {
+            "type": "string",
+            "description": "Customer display name (KHACHHANG.HOTEN)."
+        }
+    },
+    "required": [
+        "ok"
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "unlock.json",
+    "title": "unlock",
+    "description": "Server -> client: clear an active lock (Req 5.3). No payload fields.",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+}

@@ -1,0 +1,24 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "register.json",
+    "title": "register",
+    "description": "Client -> server: initial machine registration (Req 4.7, 8.1).",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+        "machine_token": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Hex-encoded random secret previously issued by AuthService."
+        },
+        "client_version": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Client build identifier, e.g. semver string."
+        }
+    },
+    "required": [
+        "machine_token",
+        "client_version"
+    ]
+}

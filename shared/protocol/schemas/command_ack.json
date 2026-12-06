@@ -1,0 +1,27 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "command_ack.json",
+    "title": "command_ack",
+    "description": "Client -> server: acknowledgement for a remote command (Req 5.2, 5.7).",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+        "command_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The unique id assigned by the server when the command was emitted."
+        },
+        "status": {
+            "type": "string",
+            "enum": [
+                "ok",
+                "error"
+            ],
+            "description": "Whether the client successfully applied the command."
+        }
+    },
+    "required": [
+        "command_id",
+        "status"
+    ]
+}

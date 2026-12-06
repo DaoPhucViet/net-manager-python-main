@@ -1,0 +1,9 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "force_fullscreen.json",
+    "title": "force_fullscreen",
+    "description": "Server -> client: force the lock screen back to fullscreen (Req 5.6, 2.7). No payload fields.",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+}

@@ -1,0 +1,23 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "lock.json",
+    "title": "lock",
+    "description": "Server -> client: lock the workstation (Req 5.1, 5.2).",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+        "reason": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Machine-readable reason code, e.g. 'manual', 'maintenance'."
+        },
+        "message": {
+            "type": "string",
+            "description": "Human-readable text shown on the lock overlay."
+        }
+    },
+    "required": [
+        "reason",
+        "message"
+    ]
+}

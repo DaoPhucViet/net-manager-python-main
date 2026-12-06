@@ -1,0 +1,24 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "login_request.json",
+    "title": "login_request",
+    "description": "Client -> server: customer login attempt (Req 7.1).",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+        "username": {
+            "type": "string",
+            "minLength": 1,
+            "description": "KHACHHANG.TENDANGNHAP."
+        },
+        "password": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Plain-text password; verified against the bcrypt hash in KHACHHANG.MATKHAU."
+        }
+    },
+    "required": [
+        "username",
+        "password"
+    ]
+}

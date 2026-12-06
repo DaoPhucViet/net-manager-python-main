@@ -1,0 +1,23 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "pending_registration.json",
+    "title": "pending_registration",
+    "description": "Server -> operator: a connection from an unknown VPN IP is awaiting confirmation (Req 8.3).",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+        "ip": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Source IP of the pending connection."
+        },
+        "default_name": {
+            "type": "string",
+            "description": "Suggested TENMAY for the new MAYTRAM row."
+        }
+    },
+    "required": [
+        "ip",
+        "default_name"
+    ]
+}

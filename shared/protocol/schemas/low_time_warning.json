@@ -1,0 +1,23 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "low_time_warning.json",
+    "title": "low_time_warning",
+    "description": "Server -> client: balance is about to run out (Req 6.5).",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+        "remaining_minutes": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Whole minutes of play time remaining at the current frozen rate."
+        },
+        "remaining_balance": {
+            "type": "number",
+            "description": "Customer balance at the moment the warning is emitted."
+        }
+    },
+    "required": [
+        "remaining_minutes",
+        "remaining_balance"
+    ]
+}

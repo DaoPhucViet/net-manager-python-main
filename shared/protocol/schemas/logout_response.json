@@ -1,0 +1,22 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "logout_response.json",
+    "title": "logout_response",
+    "description": "Server -> client: final billing summary after logout_request (Req 7.8).",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+        "final_cost": {
+            "type": "number",
+            "description": "Total cost charged for the session (HOADON.TONGTIEN)."
+        },
+        "mahoadon": {
+            "type": "integer",
+            "description": "HOADON primary key for the generated invoice."
+        }
+    },
+    "required": [
+        "final_cost",
+        "mahoadon"
+    ]
+}

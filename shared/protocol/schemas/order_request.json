@@ -1,0 +1,36 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "order_request.json",
+    "title": "order_request",
+    "description": "Client -> server: place a service order (Req 7.6).",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+        "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "madichvu",
+                    "soluong"
+                ],
+                "properties": {
+                    "madichvu": {
+                        "type": "integer",
+                        "description": "DICHVU primary key."
+                    },
+                    "soluong": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "description": "Quantity ordered for this DICHVU."
+                    }
+                }
+            }
+        }
+    },
+    "required": [
+        "items"
+    ]
+}

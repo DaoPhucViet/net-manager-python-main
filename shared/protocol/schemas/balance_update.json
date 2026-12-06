@@ -1,0 +1,33 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "balance_update.json",
+    "title": "balance_update",
+    "description": "Server -> client: customer balance changed (Req 6.4).",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+        "makhachhang": {
+            "type": "integer",
+            "description": "Customer primary key whose balance changed."
+        },
+        "new_sodu": {
+            "type": "number",
+            "description": "Balance after the change (KHACHHANG.SODU)."
+        },
+        "delta": {
+            "type": "number",
+            "description": "Signed change applied (positive = deposit, negative = deduction)."
+        },
+        "cause": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Free-form code for the change reason, e.g. 'billing_tick', 'deposit', 'service_order'."
+        }
+    },
+    "required": [
+        "makhachhang",
+        "new_sodu",
+        "delta",
+        "cause"
+    ]
+}

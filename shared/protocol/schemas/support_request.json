@@ -1,0 +1,18 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "support_request.json",
+    "title": "support_request",
+    "description": "Client -> server: open a support ticket (Req 7.7).",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+        "body": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Free-form ticket body submitted by the customer."
+        }
+    },
+    "required": [
+        "body"
+    ]
+}

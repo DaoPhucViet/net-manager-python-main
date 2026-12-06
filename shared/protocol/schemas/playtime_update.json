@@ -1,0 +1,28 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "playtime_update.json",
+    "title": "playtime_update",
+    "description": "Server -> client: periodic billing tick (Req 6.3, 7.5).",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+        "maphien": {
+            "type": "integer",
+            "description": "Active session identifier."
+        },
+        "elapsed_minutes": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Whole minutes elapsed since session start."
+        },
+        "remaining_balance": {
+            "type": "number",
+            "description": "Current KHACHHANG.SODU after the latest deduction."
+        }
+    },
+    "required": [
+        "maphien",
+        "elapsed_minutes",
+        "remaining_balance"
+    ]
+}

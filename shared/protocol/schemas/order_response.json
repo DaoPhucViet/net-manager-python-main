@@ -1,0 +1,28 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "order_response.json",
+    "title": "order_response",
+    "description": "Server -> client: result of an order_request (Req 7.6).",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+        "madondichvu": {
+            "type": "integer",
+            "description": "DONDICHVU primary key created for this order."
+        },
+        "total": {
+            "type": "number",
+            "description": "Total cost of the order in account currency."
+        },
+        "status": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Order lifecycle status, e.g. 'created', 'rejected'."
+        }
+    },
+    "required": [
+        "madondichvu",
+        "total",
+        "status"
+    ]
+}

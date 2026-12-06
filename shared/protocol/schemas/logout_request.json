@@ -1,0 +1,9 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "logout_request.json",
+    "title": "logout_request",
+    "description": "Client -> server: customer-initiated session end (Req 7.8). No payload fields.",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+}

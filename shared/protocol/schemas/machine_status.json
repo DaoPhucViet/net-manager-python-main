@@ -1,0 +1,29 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "machine_status.json",
+    "title": "machine_status",
+    "description": "Server -> operator: a MAYTRAM row's effective status changed (Req 8.5, 8.6).",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+        "mamay": {
+            "type": "integer",
+            "description": "MAYTRAM primary key whose status changed."
+        },
+        "status": {
+            "type": "string",
+            "enum": [
+                "TRỐNG",
+                "ĐANG SỬ DỤNG",
+                "BẢO TRÌ",
+                "KHÓA",
+                "OFFLINE"
+            ],
+            "description": "Effective machine status as defined in the presence-tracker transition table."
+        }
+    },
+    "required": [
+        "mamay",
+        "status"
+    ]
+}
