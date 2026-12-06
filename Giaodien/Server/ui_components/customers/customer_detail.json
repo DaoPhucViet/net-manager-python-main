@@ -1,0 +1,7 @@
+{
+  "template": "customer_detail",
+  "title": "Chi tiết khách hàng",
+  "subtitle": "Xem hồ sơ, số dư, lịch sử phiên chơi, thanh toán và gọi dịch vụ.",
+  "primary": "Đóng",
+  "mode": "detail"
+}

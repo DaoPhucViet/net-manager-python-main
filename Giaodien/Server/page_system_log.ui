@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>pageSystemLog</class>
+ <widget class="QWidget" name="pageSystemLog">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>1350</width><height>780</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Nhật ký hệ thống - NHATKYHETHONG</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget { background-color: #F5F8FC; color: #1F2937; font-family: Segoe UI, Arial; font-size: 13px; }
+QLabel#titleSystemLog { font-size: 26px; font-weight: 800; color: #1F2937; }
+QFrame { background-color: #FFFFFF; border: 1px solid #D8E2EF; border-radius: 12px; }
+QLabel[class="cardTitle"] { color: #64748B; font-size: 12px; font-weight: 700; }
+QLabel[class="cardValue"] { color: #003B73; font-size: 24px; font-weight: 800; }
+QLabel[class="sectionTitle"] { color: #003B73; font-size: 17px; font-weight: 800; }
+QLineEdit, QComboBox, QDateEdit, QDateTimeEdit, QTextEdit { background-color: #FFFFFF; border: 1px solid #C8D7E8; border-radius: 8px; padding: 9px 12px; min-height: 26px; selection-background-color: #D7EAFF; }
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus, QDateTimeEdit:focus, QTextEdit:focus { border: 1px solid #0066CC; }
+QTextEdit { min-height: 78px; padding-top: 10px; }
+QComboBox { padding-right: 34px; }
+QComboBox::drop-down, QDateEdit::drop-down, QDateTimeEdit::drop-down { width: 30px; border-left: 1px solid #D8E2EF; border-top-right-radius: 8px; border-bottom-right-radius: 8px; }
+QComboBox QAbstractItemView { background-color: #FFFFFF; border: 1px solid #C8D7E8; padding: 6px; selection-background-color: #EAF3FF; outline: 0; }
+QPushButton { border-radius: 8px; padding: 9px 14px; min-height: 24px; background-color: #FFFFFF; border: 1px solid #C8D7E8; color: #0066CC; font-weight: 600; }
+QPushButton:hover { background-color: #EAF3FF; }
+QPushButton[class="primaryButton"] { background-color: #0066CC; color: #FFFFFF; border: 1px solid #0066CC; }
+QTableWidget { background-color: #FFFFFF; border: 1px solid #D8E2EF; border-radius: 12px; gridline-color: #EEF3F8; selection-background-color: #EAF3FF; alternate-background-color: #F8FBFF; padding: 4px; }
+QTableWidget::item { padding: 8px 10px; min-height: 24px; }
+QTableWidget::item:selected { color: #003B73; }
+QHeaderView::section { background-color: #EAF3FF; color: #003B73; padding: 10px 12px; border: none; font-weight: 700; }
+QLabel[class="notice"] { background-color: #F8FBFF; border: 1px solid #D8E2EF; border-radius: 8px; padding: 8px 10px; color: #475569; font-weight: 600; }</string>
+  </property>
+  <layout class="QVBoxLayout" name="pageSystemLogLayout">
+   <property name="spacing"><number>14</number></property>
+   <property name="leftMargin"><number>18</number></property>
+   <property name="topMargin"><number>18</number></property>
+   <property name="rightMargin"><number>18</number></property>
+   <property name="bottomMargin"><number>18</number></property>
+   <item><widget class="QLabel" name="titleSystemLog"><property name="text"><string>Nhật ký hệ thống</string></property></widget></item>
+   <item>
+    <layout class="QHBoxLayout" name="statsLayout">
+     <item><widget class="QFrame" name="cardLogToday"><layout class="QVBoxLayout" name="layoutLogToday"><item><widget class="QLabel" name="labelLogToday"><property name="text"><string>Thao tác hôm nay</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueLogToday"><property name="text"><string>0</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardLogCreate"><layout class="QVBoxLayout" name="layoutLogCreate"><item><widget class="QLabel" name="labelLogCreate"><property name="text"><string>THÊM</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueLogCreate"><property name="text"><string>0</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardLogUpdate"><layout class="QVBoxLayout" name="layoutLogUpdate"><item><widget class="QLabel" name="labelLogUpdate"><property name="text"><string>SỬA</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueLogUpdate"><property name="text"><string>0</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardLogDelete"><layout class="QVBoxLayout" name="layoutLogDelete"><item><widget class="QLabel" name="labelLogDelete"><property name="text"><string>XÓA</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueLogDelete"><property name="text"><string>0</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardLogPayment"><layout class="QVBoxLayout" name="layoutLogPayment"><item><widget class="QLabel" name="labelLogPayment"><property name="text"><string>THANH TOÁN</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueLogPayment"><property name="text"><string>0</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QFrame" name="filterFrame">
+     <layout class="QHBoxLayout" name="filterLayout">
+      <item><widget class="QLineEdit" name="lineEditSystemLogSearch"><property name="placeholderText"><string>Tìm MANHATKY, tài khoản, hành động, đối tượng, nội dung...</string></property></widget></item>
+      <item><widget class="QPushButton" name="btnExportSystemLog"><property name="text"><string>Xuất nhật ký</string></property></widget></item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QTableWidget" name="tableSystemLogs">
+     <property name="rowCount"><number>0</number></property>
+     <property name="columnCount"><number>9</number></property>
+     <column><property name="text"><string>MANHATKY</string></property></column>
+     <column><property name="text"><string>THOIGIAN</string></property></column>
+     <column><property name="text"><string>Tài khoản</string></property></column>
+     <column><property name="text"><string>HANHDONG</string></property></column>
+     <column><property name="text"><string>DOITUONG</string></property></column>
+     <column><property name="text"><string>MA_DOITUONG</string></property></column>
+     <column><property name="text"><string>NOIDUNG</string></property></column>
+     <column><property name="text"><string>IP</string></property></column>
+     <column><property name="text"><string>Kết quả</string></property></column>
+    </widget>
+   </item>
+   <item><widget class="QLabel" name="labelSystemLogEmpty"><property name="text"><string>Chưa có nhật ký hệ thống. Backend nên ghi log khi thêm/sửa/xóa dữ liệu quan trọng.</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="class" stdset="0"><string>notice</string></property></widget></item>
+   <item><widget class="QLabel" name="labelSystemLogLoading"><property name="visible"><bool>false</bool></property><property name="text"><string>Đang tải nhật ký hệ thống...</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="class" stdset="0"><string>notice</string></property></widget></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

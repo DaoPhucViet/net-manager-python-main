@@ -1,0 +1,7 @@
+{
+  "template": "payment_confirm",
+  "title": "Chọn phương thức thanh toán",
+  "subtitle": "Chọn đúng enum PHUONGTHUCTHANHTOAN.",
+  "primary": "Xác nhận",
+  "mode": "form"
+}

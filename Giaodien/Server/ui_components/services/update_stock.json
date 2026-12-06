@@ -1,0 +1,7 @@
+{
+  "template": "stock_update",
+  "title": "Cập nhật tồn kho",
+  "subtitle": "Cập nhật SOLUONGTON.",
+  "primary": "Lưu tồn kho",
+  "mode": "form"
+}

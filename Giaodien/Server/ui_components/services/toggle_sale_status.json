@@ -1,0 +1,7 @@
+{
+  "template": "order_status",
+  "title": "Bật/tắt trạng thái bán",
+  "subtitle": "Cập nhật trạng thái bán dịch vụ.",
+  "primary": "Cập nhật",
+  "mode": "form"
+}

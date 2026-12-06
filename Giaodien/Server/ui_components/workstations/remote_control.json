@@ -1,0 +1,7 @@
+{
+  "template": "remote_control",
+  "title": "Điều khiển máy",
+  "subtitle": "Gửi lệnh điều khiển máy nếu backend client-agent hỗ trợ.",
+  "primary": "Gửi lệnh",
+  "mode": "form"
+}

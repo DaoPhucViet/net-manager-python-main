@@ -1,0 +1,7 @@
+{
+  "template": "customer_form",
+  "title": "Thêm khách hàng",
+  "subtitle": "Tạo tài khoản khách hàng mới.",
+  "primary": "Thêm khách hàng",
+  "mode": "form"
+}

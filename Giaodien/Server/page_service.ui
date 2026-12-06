@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>pageService</class>
+ <widget class="QWidget" name="pageService">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>1350</width><height>780</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Quản lý dịch vụ - DICHVU, DONDICHVU, CHITIETDONDICHVU</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget { background-color: #F5F8FC; color: #1F2937; font-family: Segoe UI, Arial; font-size: 13px; }
+QLabel#titleService { font-size: 26px; font-weight: 800; color: #1F2937; }
+QFrame { background-color: #FFFFFF; border: 1px solid #D8E2EF; border-radius: 12px; }
+QLabel[class="cardTitle"] { color: #64748B; font-size: 12px; font-weight: 700; }
+QLabel[class="cardValue"] { color: #003B73; font-size: 24px; font-weight: 800; }
+QLabel[class="sectionTitle"] { color: #003B73; font-size: 17px; font-weight: 800; }
+QLineEdit, QComboBox, QDateEdit, QDateTimeEdit, QTextEdit { background-color: #FFFFFF; border: 1px solid #C8D7E8; border-radius: 8px; padding: 9px 12px; min-height: 26px; selection-background-color: #D7EAFF; }
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus, QDateTimeEdit:focus, QTextEdit:focus { border: 1px solid #0066CC; }
+QTextEdit { min-height: 78px; padding-top: 10px; }
+QComboBox { padding-right: 34px; }
+QComboBox::drop-down, QDateEdit::drop-down, QDateTimeEdit::drop-down { width: 30px; border-left: 1px solid #D8E2EF; border-top-right-radius: 8px; border-bottom-right-radius: 8px; }
+QComboBox QAbstractItemView { background-color: #FFFFFF; border: 1px solid #C8D7E8; padding: 6px; selection-background-color: #EAF3FF; outline: 0; }
+QPushButton { border-radius: 8px; padding: 9px 14px; min-height: 24px; background-color: #FFFFFF; border: 1px solid #C8D7E8; color: #0066CC; font-weight: 600; }
+QPushButton:hover { background-color: #EAF3FF; }
+QPushButton[class="primaryButton"] { background-color: #0066CC; color: #FFFFFF; border: 1px solid #0066CC; }
+QPushButton[class="primaryButton"]:hover { background-color: #0057AD; }
+QPushButton[class="dangerButton"] { background-color: #FFF1F2; color: #BE123C; border: 1px solid #FECDD3; }
+QTableWidget { background-color: #FFFFFF; border: 1px solid #D8E2EF; border-radius: 12px; gridline-color: #EEF3F8; selection-background-color: #EAF3FF; alternate-background-color: #F8FBFF; padding: 4px; }
+QTableWidget::item { padding: 8px 10px; min-height: 24px; }
+QTableWidget::item:selected { color: #003B73; }
+QHeaderView::section { background-color: #EAF3FF; color: #003B73; padding: 10px 12px; border: none; font-weight: 700; }
+QTabWidget::pane { border: 1px solid #D8E2EF; border-radius: 10px; background: #FFFFFF; }
+QTabBar::tab { background: #F8FBFF; border: 1px solid #D8E2EF; padding: 8px 12px; color: #475569; font-weight: 700; }
+QTabBar::tab:selected { background: #EAF3FF; color: #003B73; }
+QLabel[class="notice"] { background-color: #F8FBFF; border: 1px solid #D8E2EF; border-radius: 8px; padding: 8px 10px; color: #475569; font-weight: 600; }</string>
+  </property>
+  <layout class="QVBoxLayout" name="pageServiceLayout">
+   <property name="spacing"><number>14</number></property>
+   <property name="leftMargin"><number>18</number></property>
+   <property name="topMargin"><number>18</number></property>
+   <property name="rightMargin"><number>18</number></property>
+   <property name="bottomMargin"><number>18</number></property>
+   <item><widget class="QLabel" name="titleService"><property name="text"><string>Quản lý dịch vụ</string></property></widget></item>
+   <item>
+    <layout class="QHBoxLayout" name="statsLayout">
+     <property name="spacing"><number>12</number></property>
+     <item><widget class="QFrame" name="cardServiceTotal"><layout class="QVBoxLayout" name="layoutServiceTotal"><item><widget class="QLabel" name="labelServiceTotal"><property name="text"><string>Tổng dịch vụ</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueServiceTotal"><property name="text"><string>0</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardFood"><layout class="QVBoxLayout" name="layoutFood"><item><widget class="QLabel" name="labelFood"><property name="text"><string>Đồ ăn</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueFood"><property name="text"><string>0</string></property><property name="styleSheet"><string notr="true">font-size:24px;font-weight:800;color:#15803D;</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardDrink"><layout class="QVBoxLayout" name="layoutDrink"><item><widget class="QLabel" name="labelDrink"><property name="text"><string>Nước uống</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueDrink"><property name="text"><string>0</string></property><property name="styleSheet"><string notr="true">font-size:24px;font-weight:800;color:#0369A1;</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardGameCard"><layout class="QVBoxLayout" name="layoutGameCard"><item><widget class="QLabel" name="labelGameCard"><property name="text"><string>Thẻ game</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueGameCard"><property name="text"><string>0</string></property><property name="styleSheet"><string notr="true">font-size:24px;font-weight:800;color:#B45309;</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardLowStock"><layout class="QVBoxLayout" name="layoutLowStock"><item><widget class="QLabel" name="labelLowStock"><property name="text"><string>Sắp hết hàng</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueLowStock"><property name="text"><string>0</string></property><property name="styleSheet"><string notr="true">font-size:24px;font-weight:800;color:#C2410C;</string></property></widget></item></layout></widget></item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QFrame" name="filterFrame">
+     <layout class="QHBoxLayout" name="filterLayout">
+      <item><widget class="QLineEdit" name="lineEditServiceSearch"><property name="placeholderText"><string>Tìm MADICHVU, TENDICHVU...</string></property></widget></item>
+      <item><widget class="QComboBox" name="comboServiceType"><item><property name="text"><string>Tất cả LOAIDICHVU</string></property></item><item><property name="text"><string>ĐỒ ĂN</string></property></item><item><property name="text"><string>NƯỚC UỐNG</string></property></item><item><property name="text"><string>THẺ GAME</string></property></item><item><property name="text"><string>DỊCH VỤ KHÁC</string></property></item></widget></item>
+      <item><widget class="QComboBox" name="comboServiceOrderStatusFilter"><item><property name="text"><string>Tất cả trạng thái đơn</string></property></item><item><property name="text"><string>ĐÃ GỌI</string></property></item><item><property name="text"><string>ĐÃ GIAO</string></property></item><item><property name="text"><string>ĐÃ THANH TOÁN</string></property></item><item><property name="text"><string>ĐÃ HỦY</string></property></item></widget></item>
+      <item><widget class="QPushButton" name="btnRefreshService"><property name="text"><string>Làm mới</string></property></widget></item>
+      <item><widget class="QPushButton" name="btnAddService"><property name="text"><string>Thêm dịch vụ</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="buttonLayout">
+     <item><widget class="QPushButton" name="btnEditService"><property name="text"><string>Sửa dịch vụ</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnDeleteService"><property name="text"><string>Xóa dịch vụ</string></property><property name="class" stdset="0"><string>dangerButton</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnUpdateStock"><property name="text"><string>Cập nhật số lượng tồn</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnCreateServiceOrder"><property name="text"><string>Tạo đơn dịch vụ</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnMarkOrderDelivered"><property name="text"><string>Đã giao</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnCancelServiceOrder"><property name="text"><string>Hủy đơn</string></property></widget></item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="bodyLayout">
+     <property name="spacing"><number>14</number></property>
+     <item>
+      <layout class="QVBoxLayout" name="serviceTablesLayout">
+       <item>
+        <widget class="QTabWidget" name="tabServices">
+         <widget class="QWidget" name="tabServiceCatalog">
+          <attribute name="title"><string>DICHVU</string></attribute>
+          <layout class="QVBoxLayout" name="tabServiceCatalogLayout">
+           <item><widget class="QTableWidget" name="tableServices"><property name="rowCount"><number>0</number></property><property name="columnCount"><number>8</number></property><column><property name="text"><string>Mã DV</string></property></column><column><property name="text"><string>Tên dịch vụ</string></property></column><column><property name="text"><string>Loại</string></property></column><column><property name="text"><string>Đơn giá</string></property></column><column><property name="text"><string>Tồn kho</string></property></column><column><property name="text"><string>Đơn vị</string></property></column><column><property name="text"><string>Trạng thái</string></property></column><column><property name="text"><string>Thao tác</string></property></column></widget></item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="tabServiceOrders">
+          <attribute name="title"><string>DONDICHVU</string></attribute>
+          <layout class="QVBoxLayout" name="tabServiceOrdersLayout">
+           <item><widget class="QTableWidget" name="tableServiceOrders"><property name="rowCount"><number>0</number></property><property name="columnCount"><number>10</number></property><column><property name="text"><string>Mã đơn</string></property></column><column><property name="text"><string>Phiên</string></property></column><column><property name="text"><string>Khách hàng</string></property></column><column><property name="text"><string>Máy</string></property></column><column><property name="text"><string>Thời gian gọi</string></property></column><column><property name="text"><string>Tổng tiền</string></property></column><column><property name="text"><string>Trạng thái</string></property></column><column><property name="text"><string>Nhân viên</string></property></column><column><property name="text"><string>Ghi chú</string></property></column><column><property name="text"><string>Thao tác</string></property></column></widget></item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="tabServiceOrderDetails">
+          <attribute name="title"><string>CHITIETDONDICHVU</string></attribute>
+          <layout class="QVBoxLayout" name="tabServiceOrderDetailsLayout">
+           <item><widget class="QTableWidget" name="tableServiceOrderDetails"><property name="rowCount"><number>0</number></property><property name="columnCount"><number>7</number></property><column><property name="text"><string>Mã đơn</string></property></column><column><property name="text"><string>Mã DV</string></property></column><column><property name="text"><string>Tên dịch vụ</string></property></column><column><property name="text"><string>SL</string></property></column><column><property name="text"><string>Đơn giá</string></property></column><column><property name="text"><string>Thành tiền</string></property></column><column><property name="text"><string>Ghi chú</string></property></column></widget></item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+       <item><widget class="QLabel" name="labelServiceEmpty"><property name="text"><string>Chưa có dữ liệu dịch vụ hoặc đơn dịch vụ.</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="class" stdset="0"><string>notice</string></property></widget></item>
+       <item><widget class="QLabel" name="labelServiceLoading"><property name="visible"><bool>false</bool></property><property name="text"><string>Đang tải dữ liệu dịch vụ...</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="class" stdset="0"><string>notice</string></property></widget></item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="rightPanelsLayout">
+       <property name="spacing"><number>12</number></property>
+       <item>
+        <widget class="QFrame" name="formServicePanel">
+         <property name="minimumSize"><size><width>320</width><height>0</height></size></property>
+         <property name="maximumSize"><size><width>350</width><height>16777215</height></size></property>
+         <layout class="QVBoxLayout" name="formServiceLayout">
+          <property name="spacing"><number>12</number></property>
+          <property name="leftMargin"><number>14</number></property>
+          <property name="topMargin"><number>14</number></property>
+          <property name="rightMargin"><number>14</number></property>
+          <property name="bottomMargin"><number>14</number></property>
+          <item><widget class="QLabel" name="formServiceTitle"><property name="text"><string>Thông tin dịch vụ</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+          <item><widget class="QLineEdit" name="lineEditMADICHVU"><property name="placeholderText"><string>MADICHVU</string></property></widget></item>
+          <item><widget class="QLineEdit" name="lineEditTENDICHVU"><property name="placeholderText"><string>TENDICHVU</string></property></widget></item>
+          <item><widget class="QComboBox" name="comboLOAIDICHVU"><item><property name="text"><string>LOAIDICHVU</string></property></item><item><property name="text"><string>ĐỒ ĂN</string></property></item><item><property name="text"><string>NƯỚC UỐNG</string></property></item><item><property name="text"><string>THẺ GAME</string></property></item><item><property name="text"><string>DỊCH VỤ KHÁC</string></property></item></widget></item>
+          <item><widget class="QLineEdit" name="lineEditDONGIA_DICHVU"><property name="placeholderText"><string>DONGIA - VNĐ</string></property></widget></item>
+          <item><widget class="QLineEdit" name="lineEditSOLUONGTON"><property name="placeholderText"><string>SOLUONGTON</string></property></widget></item>
+          <item><widget class="QLineEdit" name="lineEditDONVI_DICHVU"><property name="placeholderText"><string>DONVI</string></property></widget></item>
+          <item><widget class="QPushButton" name="btnSaveService"><property name="text"><string>Lưu dịch vụ</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QFrame" name="quickOrderPanel">
+         <property name="minimumSize"><size><width>320</width><height>0</height></size></property>
+         <property name="maximumSize"><size><width>350</width><height>16777215</height></size></property>
+         <layout class="QVBoxLayout" name="quickOrderLayout">
+          <property name="spacing"><number>12</number></property>
+          <property name="leftMargin"><number>14</number></property>
+          <property name="topMargin"><number>14</number></property>
+          <property name="rightMargin"><number>14</number></property>
+          <property name="bottomMargin"><number>14</number></property>
+          <item><widget class="QLabel" name="quickOrderTitle"><property name="text"><string>Gọi món nhanh</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+          <item><widget class="QComboBox" name="comboOrderSession"><item><property name="text"><string>MAPHIEN - TENMAY - Khách hàng</string></property></item></widget></item>
+          <item><widget class="QComboBox" name="comboOrderService"><item><property name="text"><string>MADICHVU - TENDICHVU</string></property></item></widget></item>
+          <item><widget class="QLineEdit" name="lineEditOrderQuantity"><property name="placeholderText"><string>SOLUONG</string></property></widget></item>
+          <item><widget class="QLineEdit" name="lineEditOrderUnitPrice"><property name="placeholderText"><string>DONGIA - VNĐ</string></property></widget></item>
+          <item><widget class="QLineEdit" name="lineEditOrderTotal"><property name="placeholderText"><string>THANHTIEN - VNĐ</string></property></widget></item>
+          <item><widget class="QComboBox" name="comboOrderStatus"><item><property name="text"><string>TRANGTHAI đơn</string></property></item><item><property name="text"><string>ĐÃ GỌI</string></property></item><item><property name="text"><string>ĐÃ GIAO</string></property></item><item><property name="text"><string>ĐÃ THANH TOÁN</string></property></item><item><property name="text"><string>ĐÃ HỦY</string></property></item></widget></item>
+          <item><widget class="QPushButton" name="btnAddToSession"><property name="text"><string>Thêm vào đơn dịch vụ</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item>
+          <item><widget class="QLabel" name="labelServiceNotice"><property name="text"><string>Đơn dịch vụ có thể gắn với khách hoặc máy đang chơi qua MAPHIEN.</string></property><property name="class" stdset="0"><string>notice</string></property></widget></item>
+          <item><spacer name="quickOrderSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,7 @@
+{
+  "template": "confirm_delete",
+  "title": "Xác nhận xóa dịch vụ",
+  "subtitle": "Xóa dịch vụ cần kiểm tra đơn/hóa đơn liên quan.",
+  "primary": "Xóa dịch vụ",
+  "mode": "form"
+}

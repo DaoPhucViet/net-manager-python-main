@@ -1,0 +1,7 @@
+{
+  "template": "confirm_delete",
+  "title": "Hủy phiên chơi",
+  "subtitle": "Hủy phiên chơi là thao tác quan trọng và cần xác nhận.",
+  "primary": "Hủy phiên",
+  "mode": "form"
+}

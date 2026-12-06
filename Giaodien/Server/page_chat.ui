@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>pageChat</class>
+ <widget class="QWidget" name="pageChat">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1350</width>
+    <height>780</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Hệ thống Tin nhắn / Chat - GAME CAFE MANAGER</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget { background-color: #F5F8FC; color: #1F2937; font-family: Segoe UI, Arial; font-size: 13px; }
+QLabel#titleChat { font-size: 26px; font-weight: 800; color: #1F2937; }
+QFrame { background-color: #FFFFFF; border: 1px solid #D8E2EF; border-radius: 12px; }
+QListWidget { background-color: #FFFFFF; border: 1px solid #D8E2EF; border-radius: 12px; padding: 6px; }
+QListWidget::item { padding: 12px 14px; border-bottom: 1px solid #F1F5F9; border-radius: 8px; font-weight: 600; }
+QListWidget::item:hover { background-color: #F8FAFC; }
+QListWidget::item:selected { background-color: #EAF3FF; color: #003B73; font-weight: 700; border: 1px solid #BFDBFE; }
+QLineEdit { background-color: #FFFFFF; border: 1px solid #C8D7E8; border-radius: 8px; padding: 10px 14px; min-height: 28px; }
+QLineEdit:focus { border: 1px solid #0066CC; }
+QPushButton { border-radius: 8px; padding: 10px 18px; min-height: 28px; background-color: #0066CC; color: #FFFFFF; border: 1px solid #0066CC; font-weight: bold; }
+QPushButton:hover { background-color: #0057AD; }
+QScrollArea { border: none; background-color: transparent; }</string>
+  </property>
+  <layout class="QVBoxLayout" name="pageChatLayout">
+   <property name="spacing">
+    <number>14</number>
+   </property>
+   <property name="leftMargin">
+    <number>18</number>
+   </property>
+   <property name="topMargin">
+    <number>18</number>
+   </property>
+   <property name="rightMargin">
+    <number>18</number>
+   </property>
+   <property name="bottomMargin">
+    <number>18</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="titleChat">
+     <property name="text">
+      <string>Hệ thống Tin nhắn / Chat</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="chatBodyLayout">
+     <property name="spacing">
+      <number>14</number>
+     </property>
+     <!-- LEFT SIDEBAR: List of machines -->
+     <item>
+      <layout class="QVBoxLayout" name="leftListLayout">
+       <property name="spacing">
+        <number>8</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="lblListTitle">
+         <property name="text">
+          <string>DANH SÁCH MÁY TRẠM</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">font-size: 14px; font-weight: 800; color: #003B73; padding-left: 4px;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QListWidget" name="chatMachineList">
+         <property name="minimumSize">
+          <size>
+           <width>320</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>360</width>
+           <height>16777215</height>
+          </size>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <!-- RIGHT PANEL: Chat Area -->
+     <item>
+      <widget class="QFrame" name="chatAreaFrame">
+       <layout class="QVBoxLayout" name="chatAreaLayout">
+        <property name="spacing">
+         <number>10</number>
+        </property>
+        <property name="leftMargin">
+         <number>14</number>
+        </property>
+        <property name="topMargin">
+         <number>14</number>
+        </property>
+        <property name="rightMargin">
+         <number>14</number>
+        </property>
+        <property name="bottomMargin">
+         <number>14</number>
+        </property>
+        <!-- Header -->
+        <item>
+         <widget class="QLabel" name="chatMachineHeader">
+          <property name="text">
+           <string>💬 Chọn một máy trạm để bắt đầu nhắn tin</string>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">font-size: 16px; font-weight: 800; color: #003B73; border-bottom: 2px solid #EFF6FF; padding-bottom: 8px;</string>
+          </property>
+         </widget>
+        </item>
+        <!-- Scroll Area for Messages -->
+        <item>
+         <widget class="QScrollArea" name="chatScrollArea">
+          <property name="widgetResizable">
+           <bool>true</bool>
+          </property>
+          <widget class="QWidget" name="scrollAreaWidgetContents">
+           <layout class="QVBoxLayout" name="chatMessagesLayout">
+            <property name="spacing">
+             <number>10</number>
+            </property>
+            <property name="leftMargin">
+             <number>4</number>
+            </property>
+            <property name="topMargin">
+             <number>4</number>
+            </property>
+            <property name="rightMargin">
+             <number>4</number>
+            </property>
+            <property name="bottomMargin">
+             <number>4</number>
+            </property>
+            <item>
+             <spacer name="verticalSpacer">
+              <property name="orientation">
+               <enum>Qt::Vertical</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>20</width>
+                <height>40</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+           </layout>
+          </widget>
+         </widget>
+        </item>
+        <!-- Input composer -->
+        <item>
+         <layout class="QHBoxLayout" name="chatInputLayout">
+          <property name="spacing">
+           <number>10</number>
+          </property>
+          <item>
+           <widget class="QLineEdit" name="chatInput">
+            <property name="placeholderText">
+             <string>Nhập tin nhắn gửi tới máy trạm...</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnSendChat">
+            <property name="text">
+             <string>Gửi (Send)</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

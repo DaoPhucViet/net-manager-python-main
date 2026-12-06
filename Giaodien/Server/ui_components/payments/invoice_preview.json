@@ -1,0 +1,7 @@
+{
+  "template": "invoice_preview",
+  "title": "Preview hóa đơn",
+  "subtitle": "Xem hóa đơn trước khi in.",
+  "primary": "In hóa đơn",
+  "mode": "form"
+}

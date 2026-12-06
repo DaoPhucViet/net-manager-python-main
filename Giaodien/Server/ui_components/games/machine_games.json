@@ -1,0 +1,7 @@
+{
+  "template": "game_detail",
+  "title": "Game cài trên từng máy",
+  "subtitle": "Theo dõi trạng thái cài đặt theo máy.",
+  "primary": "Đóng",
+  "mode": "detail"
+}

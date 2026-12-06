@@ -1,0 +1,7 @@
+{
+  "template": "service_form",
+  "title": "Sửa dịch vụ",
+  "subtitle": "Cập nhật DICHVU.",
+  "primary": "Lưu thay đổi",
+  "mode": "form"
+}

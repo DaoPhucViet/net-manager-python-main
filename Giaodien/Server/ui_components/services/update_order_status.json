@@ -1,0 +1,7 @@
+{
+  "template": "order_status",
+  "title": "Cập nhật trạng thái đơn",
+  "subtitle": "Chuyển ĐÃ GỌI, ĐÃ GIAO, ĐÃ THANH TOÁN hoặc ĐÃ HỦY.",
+  "primary": "Cập nhật",
+  "mode": "form"
+}

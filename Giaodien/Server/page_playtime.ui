@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>pagePlaytime</class>
+ <widget class="QWidget" name="pagePlaytime">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>1350</width><height>780</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Quản lý phiên chơi - PHIENCHOI</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget { background-color: #F5F8FC; color: #1F2937; font-family: Segoe UI, Arial; font-size: 13px; }
+QLabel#titlePlaytime { font-size: 26px; font-weight: 800; color: #1F2937; }
+QFrame { background-color: #FFFFFF; border: 1px solid #D8E2EF; border-radius: 12px; }
+QLabel[class="cardTitle"] { color: #64748B; font-size: 12px; font-weight: 700; }
+QLabel[class="cardValue"] { color: #003B73; font-size: 24px; font-weight: 800; }
+QLabel[class="sectionTitle"] { color: #003B73; font-size: 17px; font-weight: 800; }
+QLineEdit, QComboBox, QDateEdit, QDateTimeEdit, QTextEdit { background-color: #FFFFFF; border: 1px solid #C8D7E8; border-radius: 8px; padding: 9px 12px; min-height: 26px; selection-background-color: #D7EAFF; }
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus, QDateTimeEdit:focus, QTextEdit:focus { border: 1px solid #0066CC; }
+QTextEdit { min-height: 78px; padding-top: 10px; }
+QComboBox { padding-right: 34px; }
+QComboBox::drop-down, QDateEdit::drop-down, QDateTimeEdit::drop-down { width: 30px; border-left: 1px solid #D8E2EF; border-top-right-radius: 8px; border-bottom-right-radius: 8px; }
+QComboBox QAbstractItemView { background-color: #FFFFFF; border: 1px solid #C8D7E8; padding: 6px; selection-background-color: #EAF3FF; outline: 0; }
+QPushButton { border-radius: 8px; padding: 9px 14px; min-height: 24px; background-color: #FFFFFF; border: 1px solid #C8D7E8; color: #0066CC; font-weight: 600; }
+QPushButton:hover { background-color: #EAF3FF; }
+QPushButton[class="primaryButton"] { background-color: #0066CC; color: #FFFFFF; border: 1px solid #0066CC; }
+QPushButton[class="primaryButton"]:hover { background-color: #0057AD; }
+QPushButton[class="dangerButton"] { background-color: #FFF1F2; color: #BE123C; border: 1px solid #FECDD3; }
+QPushButton[class="dangerButton"]:hover { background-color: #FFE4E6; }
+QTableWidget { background-color: #FFFFFF; border: 1px solid #D8E2EF; border-radius: 12px; gridline-color: #EEF3F8; selection-background-color: #EAF3FF; alternate-background-color: #F8FBFF; padding: 4px; }
+QTableWidget::item { padding: 8px 10px; min-height: 24px; }
+QTableWidget::item:selected { color: #003B73; }
+QHeaderView::section { background-color: #EAF3FF; color: #003B73; padding: 10px 12px; border: none; font-weight: 700; }
+QTabWidget::pane { border: 1px solid #D8E2EF; border-radius: 10px; background: #FFFFFF; }
+QTabBar::tab { background: #F8FBFF; border: 1px solid #D8E2EF; padding: 8px 12px; color: #475569; font-weight: 700; }
+QTabBar::tab:selected { background: #EAF3FF; color: #003B73; }
+QLabel[class="notice"] { background-color: #F8FBFF; border: 1px solid #D8E2EF; border-radius: 8px; padding: 8px 10px; color: #475569; font-weight: 600; }</string>
+  </property>
+  <layout class="QVBoxLayout" name="pagePlaytimeLayout">
+   <property name="spacing"><number>14</number></property>
+   <property name="leftMargin"><number>18</number></property>
+   <property name="topMargin"><number>18</number></property>
+   <property name="rightMargin"><number>18</number></property>
+   <property name="bottomMargin"><number>18</number></property>
+   <item><widget class="QLabel" name="titlePlaytime"><property name="text"><string>Quản lý phiên chơi</string></property></widget></item>
+   <item>
+    <layout class="QHBoxLayout" name="statsLayout">
+     <property name="spacing"><number>12</number></property>
+     <item><widget class="QFrame" name="cardPlayingSessions"><layout class="QVBoxLayout" name="layoutPlayingSessions"><item><widget class="QLabel" name="labelPlayingSessions"><property name="text"><string>Phiên đang chơi</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valuePlayingSessions"><property name="text"><string>0</string></property><property name="styleSheet"><string notr="true">font-size:24px;font-weight:800;color:#15803D;</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardMachinesUsing"><layout class="QVBoxLayout" name="layoutMachinesUsing"><item><widget class="QLabel" name="labelMachinesUsing"><property name="text"><string>Máy đang sử dụng</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueMachinesUsing"><property name="text"><string>0</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardTotalHoursToday"><layout class="QVBoxLayout" name="layoutTotalHoursToday"><item><widget class="QLabel" name="labelTotalHoursToday"><property name="text"><string>Tổng giờ hôm nay</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueTotalHoursToday"><property name="text"><string>0 giờ</string></property><property name="styleSheet"><string notr="true">font-size:24px;font-weight:800;color:#0066CC;</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardTemporaryMoney"><layout class="QVBoxLayout" name="layoutTemporaryMoney"><item><widget class="QLabel" name="labelTemporaryMoney"><property name="text"><string>Tạm tính đang chơi</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueTemporaryMoney"><property name="text"><string>0 VNĐ</string></property><property name="styleSheet"><string notr="true">font-size:24px;font-weight:800;color:#B45309;</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardEndedSessions"><layout class="QVBoxLayout" name="layoutEndedSessions"><item><widget class="QLabel" name="labelEndedSessions"><property name="text"><string>Phiên đã kết thúc</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueEndedSessions"><property name="text"><string>0</string></property><property name="styleSheet"><string notr="true">font-size:24px;font-weight:800;color:#4B5563;</string></property></widget></item></layout></widget></item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QFrame" name="actionFrame">
+     <layout class="QHBoxLayout" name="actionLayout">
+      <item><widget class="QLineEdit" name="lineEditPlaytimeSearch"><property name="placeholderText"><string>Tìm kiếm...</string></property></widget></item>
+      <item><widget class="QComboBox" name="comboPlaytimeStatus"><item><property name="text"><string>Tất cả trạng thái</string></property></item><item><property name="text"><string>ĐANG CHƠI</string></property></item><item><property name="text"><string>ĐÃ KẾT THÚC</string></property></item></widget></item>
+      <item><widget class="QPushButton" name="btnRefreshPlaytime"><property name="text"><string>Làm mới</string></property></widget></item>
+      <item><widget class="QPushButton" name="btnStartSession"><property name="text"><string>+ Bắt đầu phiên</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item>
+      <item><widget class="QPushButton" name="btnEndSession"><property name="text"><string>Kết thúc phiên</string></property><property name="class" stdset="0"><string>dangerButton</string></property></widget></item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="bodyLayout">
+     <property name="spacing"><number>14</number></property>
+     <item>
+      <layout class="QVBoxLayout" name="sessionTablesLayout">
+       <item>
+        <widget class="QTabWidget" name="tabSessions">
+         <widget class="QWidget" name="tabActiveSessions">
+          <attribute name="title"><string>Đang chơi</string></attribute>
+          <layout class="QVBoxLayout" name="tabActiveSessionsLayout">
+           <item><widget class="QTableWidget" name="tableActiveSessions"><property name="rowCount"><number>0</number></property><property name="columnCount"><number>9</number></property><column><property name="text"><string>Mã phiên</string></property></column><column><property name="text"><string>Khách hàng</string></property></column><column><property name="text"><string>Máy</string></property></column><column><property name="text"><string>Loại máy</string></property></column><column><property name="text"><string>Bắt đầu</string></property></column><column><property name="text"><string>Thời lượng</string></property></column><column><property name="text"><string>Đơn giá/giờ</string></property></column><column><property name="text"><string>Tạm tính</string></property></column><column><property name="text"><string>Trạng thái</string></property></column></widget></item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="tabSessionHistory">
+          <attribute name="title"><string>Lịch sử phiên</string></attribute>
+          <layout class="QVBoxLayout" name="tabSessionHistoryLayout">
+           <item><widget class="QTableWidget" name="tableSessionHistory"><property name="rowCount"><number>0</number></property><property name="columnCount"><number>10</number></property><column><property name="text"><string>Mã phiên</string></property></column><column><property name="text"><string>Khách hàng</string></property></column><column><property name="text"><string>Máy</string></property></column><column><property name="text"><string>Bắt đầu</string></property></column><column><property name="text"><string>Kết thúc</string></property></column><column><property name="text"><string>Thời lượng</string></property></column><column><property name="text"><string>Tiền giờ</string></property></column><column><property name="text"><string>Dịch vụ</string></property></column><column><property name="text"><string>Mã HĐ</string></property></column><column><property name="text"><string>Trạng thái</string></property></column></widget></item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+       <item><widget class="QLabel" name="labelPlaytimeEmpty"><property name="text"><string>Chưa có phiên chơi. Bấm "Bắt đầu phiên" để tạo phiên mới.</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="class" stdset="0"><string>notice</string></property></widget></item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="rightPanelsLayout">
+       <property name="spacing"><number>12</number></property>
+       <!-- PANEL CHI TIẾT PHIÊN ĐANG CHƠI -->
+       <item>
+        <widget class="QFrame" name="sessionDetailPanel">
+         <property name="minimumSize"><size><width>310</width><height>220</height></size></property>
+         <property name="maximumSize"><size><width>340</width><height>240</height></size></property>
+         <property name="styleSheet"><string notr="true">QFrame { background-color: #1E3A5F; border-radius: 12px; border: none; }</string></property>
+         <layout class="QVBoxLayout" name="sessionDetailLayout">
+          <property name="spacing"><number>6</number></property>
+          <property name="leftMargin"><number>16</number></property>
+          <property name="topMargin"><number>14</number></property>
+          <property name="rightMargin"><number>16</number></property>
+          <property name="bottomMargin"><number>14</number></property>
+          <item><widget class="QLabel" name="sessionDetailTitle">
+           <property name="styleSheet"><string notr="true">color: #FFFFFF; font-size: 16px; font-weight: 700;</string></property>
+           <property name="text"><string>PHIÊN ĐANG CHƠI</string></property>
+          </widget></item>
+          <item><widget class="QLabel" name="sessionDetailSubtitle">
+           <property name="styleSheet"><string notr="true">color: #94A3B8; font-size: 12px;</string></property>
+           <property name="text"><string>Thông tin realtime</string></property>
+          </widget></item>
+          <item><widget class="QLabel"><property name="text"><string></string></property></widget></item>
+          <!-- Số dư khách hàng -->
+          <item>
+           <layout class="QHBoxLayout" name="balanceLayout">
+            <item><widget class="QLabel" name="labelBalanceTitle">
+             <property name="styleSheet"><string notr="true">color: #94A3B8; font-size: 12px;</string></property>
+             <property name="text"><string>Số dư khách:</string></property>
+            </widget></item>
+            <item><widget class="QLabel" name="valueBalance">
+             <property name="styleSheet"><string notr="true">color: #22C55E; font-size: 18px; font-weight: 800;</string></property>
+             <property name="text"><string>0 VNĐ</string></property>
+            </widget></item>
+           </layout>
+          </item>
+          <!-- Giá/giờ -->
+          <item>
+           <layout class="QHBoxLayout" name="priceLayout">
+            <item><widget class="QLabel" name="labelPriceTitle">
+             <property name="styleSheet"><string notr="true">color: #94A3B8; font-size: 12px;</string></property>
+             <property name="text"><string>Giá máy:</string></property>
+            </widget></item>
+            <item><widget class="QLabel" name="valuePricePerHour">
+             <property name="styleSheet"><string notr="true">color: #FBBF24; font-size: 16px; font-weight: 700;</string></property>
+             <property name="text"><string>0đ/giờ</string></property>
+            </widget></item>
+           </layout>
+          </item>
+          <!-- Thời gian đã chơi -->
+          <item>
+           <layout class="QHBoxLayout" name="durationLayout">
+            <item><widget class="QLabel" name="labelDurationTitle">
+             <property name="styleSheet"><string notr="true">color: #94A3B8; font-size: 12px;</string></property>
+             <property name="text"><string>Thời gian:</string></property>
+            </widget></item>
+            <item><widget class="QLabel" name="valueDuration">
+             <property name="styleSheet"><string notr="true">color: #60A5FA; font-size: 18px; font-weight: 800;</string></property>
+             <property name="text"><string>00:00:00</string></property>
+            </widget></item>
+           </layout>
+          </item>
+          <!-- Tạm tính -->
+          <item>
+           <layout class="QHBoxLayout" name="costLayout">
+            <item><widget class="QLabel" name="labelCostTitle">
+             <property name="styleSheet"><string notr="true">color: #94A3B8; font-size: 12px;</string></property>
+             <property name="text"><string>Tạm tính:</string></property>
+            </widget></item>
+            <item><widget class="QLabel" name="valueEstimatedCost">
+             <property name="styleSheet"><string notr="true">color: #F87171; font-size: 16px; font-weight: 700;</string></property>
+             <property name="text"><string>0 VNĐ</string></property>
+            </widget></item>
+           </layout>
+          </item>
+          <!-- Cảnh báo -->
+          <item>
+           <widget class="QLabel" name="lowTimeWarning">
+            <property name="visible"><bool>false</bool></property>
+            <property name="styleSheet"><string notr="true">color: #EF4444; font-size: 13px; font-weight: 700; background-color: rgba(239,68,68,0.2); padding: 6px; border-radius: 6px;</string></property>
+            <property name="alignment"><set>Qt::AlignCenter</set></property>
+            <property name="text"><string>! Còn 5 phút sử dụng!</string></property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <!-- PANEL BẮT ĐẦU PHIÊN -->
+       <item>
+        <widget class="QFrame" name="startSessionPanel">
+         <layout class="QVBoxLayout" name="startSessionLayout">
+          <property name="spacing"><number>12</number></property>
+          <property name="leftMargin"><number>14</number></property>
+          <property name="topMargin"><number>14</number></property>
+          <property name="rightMargin"><number>14</number></property>
+          <property name="bottomMargin"><number>14</number></property>
+          <item><widget class="QLabel" name="startSessionTitle"><property name="text"><string>Bắt đầu phiên chơi</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+          <item><widget class="QComboBox" name="comboPlaytimeCustomer"><item><property name="text"><string>Chọn khách hàng...</string></property></item></widget></item>
+          <item><widget class="QComboBox" name="comboPlaytimeMachine"><item><property name="text"><string>Chọn máy trống...</string></property></item></widget></item>
+          <item><widget class="QFrame" name="previewPriceFrame">
+           <property name="styleSheet"><string notr="true">background-color: #F0F9FF; border-radius: 8px; border: 1px solid #BAE6FD;</string></property>
+           <layout class="QVBoxLayout" name="previewPriceLayout">
+            <item><widget class="QLabel" name="labelPreviewMachineType">
+             <property name="styleSheet"><string notr="true">color: #0369A1; font-size: 12px; font-weight: 600;</string></property>
+             <property name="text"><string>Loại máy: --</string></property>
+            </widget></item>
+            <item><widget class="QLabel" name="labelPreviewPrice">
+             <property name="styleSheet"><string notr="true">color: #0284C7; font-size: 16px; font-weight: 700;</string></property>
+             <property name="text"><string>Giá: -- VNĐ/giờ</string></property>
+            </widget></item>
+           </layout>
+          </widget></item>
+          <item><widget class="QPushButton" name="btnSaveStartSession">
+           <property name="text"><string>BAT DAU PHIEN</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

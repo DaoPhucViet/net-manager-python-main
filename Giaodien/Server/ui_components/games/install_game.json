@@ -1,0 +1,7 @@
+{
+  "template": "machine_game",
+  "title": "Cài game vào máy",
+  "subtitle": "Tạo hoặc cập nhật MAY_GAME.",
+  "primary": "Cài game",
+  "mode": "form"
+}

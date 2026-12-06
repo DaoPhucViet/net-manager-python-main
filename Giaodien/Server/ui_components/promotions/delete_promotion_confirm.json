@@ -1,0 +1,7 @@
+{
+  "template": "confirm_delete",
+  "title": "Xác nhận xóa khuyến mãi",
+  "subtitle": "Xóa KHUYENMAI cần kiểm tra hóa đơn liên quan.",
+  "primary": "Xóa khuyến mãi",
+  "mode": "form"
+}

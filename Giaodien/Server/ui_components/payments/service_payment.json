@@ -1,0 +1,7 @@
+{
+  "template": "invoice_form",
+  "title": "Thanh toán dịch vụ",
+  "subtitle": "Thanh toán DONDICHVU độc lập hoặc gắn với phiên chơi.",
+  "primary": "Thanh toán dịch vụ",
+  "mode": "form"
+}

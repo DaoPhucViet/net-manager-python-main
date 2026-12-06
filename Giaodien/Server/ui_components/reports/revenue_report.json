@@ -1,0 +1,7 @@
+{
+  "template": "report",
+  "title": "Báo cáo doanh thu",
+  "subtitle": "Doanh thu theo ngày/tháng/khoảng thời gian.",
+  "primary": "Xem doanh thu",
+  "mode": "form"
+}

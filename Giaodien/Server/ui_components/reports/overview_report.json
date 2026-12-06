@@ -1,0 +1,7 @@
+{
+  "template": "report",
+  "title": "Báo cáo tổng quan",
+  "subtitle": "Tổng quan doanh thu, phiên chơi, khách và đơn dịch vụ.",
+  "primary": "Xem báo cáo",
+  "mode": "form"
+}

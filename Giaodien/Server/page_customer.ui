@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>pageCustomer</class>
+ <widget class="QWidget" name="pageCustomer">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>1350</width><height>780</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Quản lý khách hàng - KHACHHANG</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget { background-color: #F5F8FC; color: #1F2937; font-family: Segoe UI, Arial; font-size: 13px; }
+QLabel#titleCustomer { font-size: 26px; font-weight: 800; color: #1F2937; }
+QFrame { background-color: #FFFFFF; border: 1px solid #D8E2EF; border-radius: 12px; }
+QLabel[class="cardTitle"] { color: #64748B; font-size: 12px; font-weight: 700; }
+QLabel[class="cardValue"] { color: #003B73; font-size: 24px; font-weight: 800; }
+QLabel[class="sectionTitle"] { color: #003B73; font-size: 17px; font-weight: 800; }
+QLineEdit, QComboBox, QDateEdit, QDateTimeEdit, QTextEdit { background-color: #FFFFFF; border: 1px solid #C8D7E8; border-radius: 8px; padding: 9px 12px; min-height: 26px; selection-background-color: #D7EAFF; }
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus, QDateTimeEdit:focus, QTextEdit:focus { border: 1px solid #0066CC; }
+QTextEdit { min-height: 78px; padding-top: 10px; }
+QComboBox { padding-right: 34px; }
+QComboBox::drop-down, QDateEdit::drop-down, QDateTimeEdit::drop-down { width: 30px; border-left: 1px solid #D8E2EF; border-top-right-radius: 8px; border-bottom-right-radius: 8px; }
+QComboBox QAbstractItemView { background-color: #FFFFFF; border: 1px solid #C8D7E8; padding: 6px; selection-background-color: #EAF3FF; outline: 0; }
+QPushButton { border-radius: 8px; padding: 9px 14px; min-height: 24px; background-color: #FFFFFF; border: 1px solid #C8D7E8; color: #0066CC; font-weight: 600; }
+QPushButton:hover { background-color: #EAF3FF; }
+QPushButton[class="primaryButton"] { background-color: #0066CC; color: #FFFFFF; border: 1px solid #0066CC; }
+QPushButton[class="primaryButton"]:hover { background-color: #0057AD; }
+QPushButton[class="dangerButton"] { background-color: #FFF1F2; color: #BE123C; border: 1px solid #FECDD3; }
+QTableWidget { background-color: #FFFFFF; border: 1px solid #D8E2EF; border-radius: 12px; gridline-color: #EEF3F8; selection-background-color: #EAF3FF; alternate-background-color: #F8FBFF; padding: 4px; }
+QTableWidget::item { padding: 8px 10px; min-height: 24px; }
+QTableWidget::item:selected { color: #003B73; }
+QHeaderView::section { background-color: #EAF3FF; color: #003B73; padding: 10px 12px; border: none; font-weight: 700; }
+QTabWidget::pane { border: 1px solid #D8E2EF; border-radius: 10px; background: #FFFFFF; }
+QTabBar::tab { background: #F8FBFF; border: 1px solid #D8E2EF; padding: 8px 12px; color: #475569; font-weight: 700; }
+QTabBar::tab:selected { background: #EAF3FF; color: #003B73; }
+QLabel[class="notice"] { background-color: #F8FBFF; border: 1px solid #D8E2EF; border-radius: 8px; padding: 8px 10px; color: #475569; font-weight: 600; }</string>
+  </property>
+  <layout class="QVBoxLayout" name="pageCustomerLayout">
+   <property name="spacing"><number>14</number></property>
+   <property name="leftMargin"><number>18</number></property>
+   <property name="topMargin"><number>18</number></property>
+   <property name="rightMargin"><number>18</number></property>
+   <property name="bottomMargin"><number>18</number></property>
+   <item><widget class="QLabel" name="titleCustomer"><property name="text"><string>Quản lý khách hàng</string></property></widget></item>
+   <item>
+    <layout class="QHBoxLayout" name="statsLayout">
+     <property name="spacing"><number>12</number></property>
+     <item><widget class="QFrame" name="cardTotalCustomers"><layout class="QVBoxLayout" name="layoutTotalCustomers"><item><widget class="QLabel" name="labelTotalCustomers"><property name="text"><string>Tổng khách hàng</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueTotalCustomers"><property name="text"><string>0</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardActiveCustomers"><layout class="QVBoxLayout" name="layoutActiveCustomers"><item><widget class="QLabel" name="labelActiveCustomers"><property name="text"><string>Tài khoản hoạt động</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueActiveCustomers"><property name="text"><string>0</string></property><property name="styleSheet"><string notr="true">font-size:24px;font-weight:800;color:#15803D;</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardLockedCustomers"><layout class="QVBoxLayout" name="layoutLockedCustomers"><item><widget class="QLabel" name="labelLockedCustomers"><property name="text"><string>Tài khoản bị khóa</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueLockedCustomers"><property name="text"><string>0</string></property><property name="styleSheet"><string notr="true">font-size:24px;font-weight:800;color:#4B5563;</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardNewCustomers"><layout class="QVBoxLayout" name="layoutNewCustomers"><item><widget class="QLabel" name="labelNewCustomers"><property name="text"><string>Khách mới trong tháng</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueNewCustomers"><property name="text"><string>0</string></property><property name="styleSheet"><string notr="true">font-size:24px;font-weight:800;color:#B45309;</string></property></widget></item></layout></widget></item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QFrame" name="filterFrame">
+     <layout class="QHBoxLayout" name="filterLayout">
+      <item><widget class="QLineEdit" name="lineEditCustomerSearch"><property name="placeholderText"><string>Tìm theo TÊN ĐĂNG NHẬP hoặc SỐ ĐIỆN THOẠI...</string></property></widget></item>
+      <item><widget class="QComboBox" name="comboCustomerStatus"><item><property name="text"><string>Tất cả trạng thái</string></property></item><item><property name="text"><string>HOẠT ĐỘNG</string></property></item><item><property name="text"><string>KHÓA</string></property></item></widget></item>
+      <item><widget class="QPushButton" name="btnCustomerAdd"><property name="text"><string>Thêm khách hàng</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="buttonLayout">
+     <item><widget class="QPushButton" name="btnCustomerEdit"><property name="text"><string>Sửa thông tin</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnCustomerDelete"><property name="text"><string>Xóa khách hàng</string></property><property name="class" stdset="0"><string>dangerButton</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnCustomerCreateAccount"><property name="text"><string>Tạo tài khoản thành viên</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnCustomerDeposit"><property name="text"><string>Nạp tiền</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnCustomerLock"><property name="text"><string>Khóa tài khoản</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnCustomerUnlock"><property name="text"><string>Mở khóa</string></property></widget></item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="bodyLayout">
+     <property name="spacing"><number>14</number></property>
+     <item>
+      <layout class="QVBoxLayout" name="customerTablesLayout">
+       <property name="spacing"><number>8</number></property>
+       <item>
+        <widget class="QTableWidget" name="tableCustomers">
+         <property name="rowCount"><number>0</number></property>
+         <property name="columnCount"><number>9</number></property>
+         <property name="verticalScrollBarPolicy"><enum>Qt::ScrollBarAsNeeded</enum></property>
+         <property name="horizontalScrollBarPolicy"><enum>Qt::ScrollBarAsNeeded</enum></property>
+         <column><property name="text"><string>Mã KH</string></property><property name="width"><number>80</number></property></column>
+         <column><property name="text"><string>Họ tên</string></property><property name="width"><number>140</number></property></column>
+         <column><property name="text"><string>Tài khoản</string></property><property name="width"><number>115</number></property></column>
+         <column><property name="text"><string>SĐT</string></property><property name="width"><number>115</number></property></column>
+         <column><property name="text"><string>Email</string></property><property name="width"><number>180</number></property></column>
+         <column><property name="text"><string>Số dư</string></property><property name="width"><number>100</number></property></column>
+         <column><property name="text"><string>Tổng giờ chơi</string></property><property name="width"><number>110</number></property></column>
+         <column><property name="text"><string>Ngày tạo</string></property><property name="width"><number>100</number></property></column>
+         <column><property name="text"><string>Trạng thái</string></property><property name="width"><number>70</number></property></column>
+        </widget>
+       </item>
+       <item><widget class="QLabel" name="labelCustomerLoading"><property name="visible"><bool>false</bool></property><property name="text"><string>Đang tải danh sách khách hàng...</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="class" stdset="0"><string>notice</string></property></widget></item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

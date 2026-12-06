@@ -1,0 +1,7 @@
+{
+  "template": "promotion_check",
+  "title": "Áp dụng khuyến mãi",
+  "subtitle": "Kiểm tra thời hạn và loại giảm giá trước khi áp dụng.",
+  "primary": "Áp dụng",
+  "mode": "form"
+}

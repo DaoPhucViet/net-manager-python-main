@@ -1,0 +1,7 @@
+{
+  "template": "game_form",
+  "title": "Thêm game",
+  "subtitle": "Tạo GAME mới.",
+  "primary": "Thêm game",
+  "mode": "form"
+}

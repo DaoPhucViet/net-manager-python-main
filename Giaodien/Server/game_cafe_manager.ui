@@ -1,0 +1,1061 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1600</width>
+    <height>900</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>GAME CAFE MANAGER - Hệ thống quản lý quán game</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow, QWidget#centralwidget {
+    background-color: #F5F8FC;
+    color: #1F2937;
+    font-family: Segoe UI, Arial;
+    font-size: 13px;
+}
+QFrame#sidebarFrame {
+    background-color: #003B73;
+    border: none;
+}
+QLabel#logoTitle {
+    color: #FFFFFF;
+    font-size: 21px;
+    font-weight: 800;
+}
+QLabel#logoSubtitle, QLabel#serverInfoLabel {
+    color: #D7EAFF;
+}
+QPushButton {
+    border-radius: 8px;
+    padding: 9px 14px;
+    min-height: 24px;
+}
+QPushButton[class="menuButton"] {
+    background-color: transparent;
+    color: #EAF3FF;
+    text-align: left;
+    font-size: 15px;
+    font-weight: 700;
+    min-height: 38px;
+    padding-left: 16px;
+    padding-right: 14px;
+}
+QPushButton[class="menuButton"]:hover {
+    background-color: #0B5CAD;
+}
+QPushButton[class="menuButton"][active="true"] {
+    background-color: #EAF3FF;
+    color: #003B73;
+}
+QPushButton[class="primaryButton"] {
+    background-color: #0066CC;
+    color: #FFFFFF;
+    border: 1px solid #0066CC;
+    font-weight: 700;
+}
+QPushButton[class="primaryButton"]:hover {
+    background-color: #0057AD;
+}
+QPushButton[class="secondaryButton"] {
+    background-color: #FFFFFF;
+    color: #0066CC;
+    border: 1px solid #C8D7E8;
+    font-weight: 600;
+}
+QPushButton[class="secondaryButton"]:hover {
+    background-color: #EAF3FF;
+}
+QFrame#headerFrame, QFrame#footerFrame, QFrame[class="cardFrame"], QFrame[class="panelFrame"], QFrame[class="chartFrame"] {
+    background-color: #FFFFFF;
+    border: 1px solid #D8E2EF;
+    border-radius: 12px;
+}
+QFrame#headerFrame, QFrame#footerFrame {
+    border-radius: 0px;
+    border-left: none;
+    border-right: none;
+}
+QLabel[class="pageTitle"] {
+    color: #1F2937;
+    font-size: 26px;
+    font-weight: 800;
+}
+QLabel[class="cardTitle"] {
+    color: #64748B;
+    font-size: 12px;
+    font-weight: 700;
+}
+QLabel[class="cardValue"] {
+    color: #003B73;
+    font-size: 24px;
+    font-weight: 800;
+}
+QLabel[class="sectionTitle"] {
+    color: #1F2937;
+    font-size: 17px;
+    font-weight: 800;
+}
+QLineEdit, QComboBox, QDateEdit, QDateTimeEdit, QTextEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #C8D7E8;
+    border-radius: 8px;
+    padding: 9px 12px;
+    min-height: 26px;
+    selection-background-color: #D7EAFF;
+}
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus, QDateTimeEdit:focus, QTextEdit:focus {
+    border: 1px solid #0066CC;
+}
+QTextEdit {
+    min-height: 78px;
+    padding-top: 10px;
+}
+QComboBox {
+    padding-right: 34px;
+}
+QComboBox::drop-down, QDateEdit::drop-down, QDateTimeEdit::drop-down {
+    width: 30px;
+    border-left: 1px solid #D8E2EF;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+QComboBox QAbstractItemView {
+    background-color: #FFFFFF;
+    border: 1px solid #C8D7E8;
+    padding: 6px;
+    selection-background-color: #EAF3FF;
+    outline: 0;
+}
+QTableWidget {
+    background-color: #FFFFFF;
+    border: 1px solid #D8E2EF;
+    border-radius: 12px;
+    gridline-color: #EEF3F8;
+    selection-background-color: #EAF3FF;
+    alternate-background-color: #F8FBFF;
+    padding: 4px;
+}
+QTableWidget::item {
+    padding: 8px 10px;
+    min-height: 24px;
+}
+QTableWidget::item:selected {
+    color: #003B73;
+}
+QHeaderView::section {
+    background-color: #EAF3FF;
+    color: #003B73;
+    padding: 10px 12px;
+    border: none;
+    font-weight: 700;
+}
+QScrollArea {
+    border: none;
+    background-color: transparent;
+}
+QLabel[class="statusUsing"] {
+    background-color: #DCFCE7;
+    color: #15803D;
+    border-radius: 8px;
+    padding: 5px 9px;
+    font-weight: 700;
+}
+QLabel[class="statusEmpty"] {
+    background-color: #E0F2FE;
+    color: #0369A1;
+    border-radius: 8px;
+    padding: 5px 9px;
+    font-weight: 700;
+}
+QLabel[class="statusMaintenance"] {
+    background-color: #FFEDD5;
+    color: #C2410C;
+    border-radius: 8px;
+    padding: 5px 9px;
+    font-weight: 700;
+}
+QLabel[class="statusLocked"] {
+    background-color: #F3F4F6;
+    color: #4B5563;
+    border-radius: 8px;
+    padding: 5px 9px;
+    font-weight: 700;
+}
+QLabel[class="statusVip"] {
+    background-color: #FEF3C7;
+    color: #B45309;
+    border-radius: 8px;
+    padding: 5px 9px;
+    font-weight: 700;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="mainLayout">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <widget class="QFrame" name="sidebarFrame">
+      <property name="minimumSize">
+       <size>
+        <width>280</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>280</width>
+        <height>16777215</height>
+       </size>
+      </property>
+      <layout class="QVBoxLayout" name="sidebarLayout">
+       <property name="spacing">
+        <number>10</number>
+       </property>
+       <property name="leftMargin">
+        <number>18</number>
+       </property>
+       <property name="topMargin">
+        <number>24</number>
+       </property>
+       <property name="rightMargin">
+        <number>18</number>
+       </property>
+       <property name="bottomMargin">
+        <number>18</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="logoTitle">
+         <property name="text">
+          <string>GAME CAFE MANAGER</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="logoSubtitle">
+         <property name="text">
+          <string>HỆ THỐNG QUẢN LÝ QUÁN GAME</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <spacer name="sidebarTopSpacer">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>14</height>
+          </size>
+         </property>
+       </spacer>
+      </item>
+       <item>
+        <widget class="QPushButton" name="btnHome">
+         <property name="text">
+          <string>Trang chủ</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>menuButton</string>
+         </property>
+        </widget>
+       </item>
+       <item><widget class="QPushButton" name="btnChatSidebar"><property name="text"><string>Tin nhắn / Chat</string></property><property name="class" stdset="0"><string>menuButton</string></property></widget></item><item>
+        <widget class="QPushButton" name="btnWorkstation">
+         <property name="text">
+          <string>Quản lý máy</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>menuButton</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+       <widget class="QPushButton" name="btnCustomer">
+         <property name="text">
+          <string>Quản lý khách hàng</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>menuButton</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+       <widget class="QPushButton" name="btnPlaytime">
+         <property name="text">
+          <string>Phiên chơi</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>menuButton</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+       <widget class="QPushButton" name="btnService">
+         <property name="text">
+          <string>Dịch vụ và gọi món</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>menuButton</string>
+         </property>
+        </widget>
+       </item>
+
+       <item>
+       <widget class="QPushButton" name="btnPayment">
+         <property name="text">
+          <string>Quản lý hóa đơn</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>menuButton</string>
+         </property>
+        </widget>
+       </item>
+
+       <item>
+       <widget class="QPushButton" name="btnReport">
+         <property name="text">
+          <string>Báo cáo thống kê</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>menuButton</string>
+         </property>
+        </widget>
+       </item>
+
+
+       <item>
+       <widget class="QPushButton" name="btnSystemLog">
+         <property name="text">
+          <string>Nhật ký hệ thống</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>menuButton</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <spacer name="sidebarBottomSpacer">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>40</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <widget class="QFrame" name="serverInfoFrame">
+         <property name="styleSheet">
+          <string notr="true">QFrame#serverInfoFrame {
+    background-color: #004C99;
+    border: 1px solid #1E70BA;
+    border-radius: 12px;
+}
+QLabel {
+    color: #EAF3FF;
+    font-weight: 600;
+}</string>
+         </property>
+         <layout class="QVBoxLayout" name="serverInfoLayout">
+          <item>
+           <widget class="QLabel" name="serverInfoLabel">
+            <property name="text">
+             <string>Máy chủ: SERVER-01
+Phiên bản: 1.0.0
+CSDL: Đang kết nối</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QWidget" name="rightContentWidget">
+      <layout class="QVBoxLayout" name="rightContentLayout">
+       <property name="spacing">
+        <number>0</number>
+       </property>
+       <property name="leftMargin">
+        <number>0</number>
+       </property>
+       <property name="topMargin">
+        <number>0</number>
+       </property>
+       <property name="rightMargin">
+        <number>0</number>
+       </property>
+       <property name="bottomMargin">
+        <number>0</number>
+       </property>
+       <item>
+        <widget class="QFrame" name="headerFrame">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>70</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>70</height>
+          </size>
+         </property>
+         <layout class="QHBoxLayout" name="headerLayout">
+          <property name="spacing">
+           <number>12</number>
+          </property>
+          <property name="leftMargin">
+           <number>22</number>
+          </property>
+          <property name="rightMargin">
+           <number>22</number>
+          </property>
+          <item>
+           <spacer>
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeType">
+             <enum>QSizePolicy::Expanding</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QLabel" name="labelNotification">
+            <property name="text">
+             <string>🔔 0</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="labelAdminAvatar">
+            <property name="text">
+             <string>admin - Quản trị viên</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnSettings">
+            <property name="text">
+             <string>Cài đặt</string>
+            </property>
+            <property name="class" stdset="0">
+             <string>primaryButton</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QStackedWidget" name="stackedWidgetPages">
+         <property name="currentIndex">
+          <number>0</number>
+         </property>
+         <widget class="QWidget" name="pageDashboard">
+          <layout class="QVBoxLayout" name="pageDashboardLayout">
+           <property name="spacing"><number>14</number></property>
+           <property name="leftMargin"><number>22</number></property>
+           <property name="topMargin"><number>20</number></property>
+           <property name="rightMargin"><number>22</number></property>
+           <property name="bottomMargin"><number>20</number></property>
+           <item>
+            <widget class="QScrollArea" name="scrollAreaDashboard">
+             <property name="widgetResizable"><bool>true</bool></property>
+             <widget class="QWidget" name="dashboardContent">
+              <layout class="QVBoxLayout" name="dashboardContentLayout">
+               <property name="spacing"><number>14</number></property>
+               <property name="leftMargin"><number>0</number></property>
+               <property name="topMargin"><number>0</number></property>
+               <property name="rightMargin"><number>0</number></property>
+               <property name="bottomMargin"><number>0</number></property>
+               <item>
+                <widget class="QFrame" name="dashboardHeaderFrame">
+                 <property name="class" stdset="0"><string>panelFrame</string></property>
+                 <property name="styleSheet"><string notr="true">QFrame#dashboardHeaderFrame { background-color:#003B73; border-radius:12px; border:1px solid #0B5CAD; } QLabel { color:#FFFFFF; }</string></property>
+                 <layout class="QHBoxLayout" name="dashboardHeaderLayout">
+                  <property name="leftMargin"><number>18</number></property>
+                  <property name="topMargin"><number>16</number></property>
+                  <property name="rightMargin"><number>18</number></property>
+                  <property name="bottomMargin"><number>16</number></property>
+                  <item>
+                   <layout class="QVBoxLayout" name="dashboardTitleLayout">
+                    <item><widget class="QLabel" name="labelDashboardTitle"><property name="text"><string>GAME CAFE MANAGER</string></property><property name="styleSheet"><string notr="true">font-size:26px;font-weight:900;color:#FFFFFF;</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelDashboardSubtitle"><property name="text"><string>Dashboard vận hành quán game - theo dõi máy, khách, dịch vụ và doanh thu trong ngày</string></property><property name="styleSheet"><string notr="true">font-size:14px;font-weight:600;color:#D7EAFF;</string></property></widget></item>
+                   </layout>
+                  </item>
+                  <item><spacer name="dashboardHeaderSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+                  <item>
+                   <layout class="QVBoxLayout" name="dashboardInfoLayout">
+                    <item><widget class="QLabel" name="labelCurrentDateTime"><property name="text"><string>Thứ tư, 06/05/2026 10:00</string></property><property name="alignment"><set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set></property><property name="styleSheet"><string notr="true">font-size:14px;font-weight:800;color:#FFFFFF;</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelLoggedEmployee"><property name="text"><string>admin - Quản trị viên</string></property><property name="alignment"><set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set></property><property name="styleSheet"><string notr="true">font-size:13px;font-weight:600;color:#D7EAFF;</string></property></widget></item>
+                   </layout>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="btnChat">
+                    <property name="text"><string>Chat</string></property>
+                    <property name="class" stdset="0"><string>secondaryButton</string></property>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+               <item>
+                <layout class="QGridLayout" name="dashboardStatsGrid">
+                 <property name="spacing"><number>12</number></property>
+                 <item row="0" column="0"><widget class="QFrame" name="dashStatTotalMachines"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="dashStatTotalMachinesLayout"><item><widget class="QLabel" name="dashLabelTotalMachines"><property name="text"><string>Tổng số máy</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="dashValueTotalMachines"><property name="text"><string>40</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+                 <item row="0" column="1"><widget class="QFrame" name="dashStatUsingMachines"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="dashStatUsingMachinesLayout"><item><widget class="QLabel" name="dashLabelUsingMachines"><property name="text"><string>Máy đang sử dụng</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="dashValueUsingMachines"><property name="text"><string>18</string></property><property name="styleSheet"><string notr="true">font-size:24px;font-weight:900;color:#DC2626;</string></property></widget></item></layout></widget></item>
+                 <item row="0" column="2"><widget class="QFrame" name="dashStatEmptyMachines"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="dashStatEmptyMachinesLayout"><item><widget class="QLabel" name="dashLabelEmptyMachines"><property name="text"><string>Máy còn trống</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="dashValueEmptyMachines"><property name="text"><string>15</string></property><property name="styleSheet"><string notr="true">font-size:24px;font-weight:900;color:#16A34A;</string></property></widget></item></layout></widget></item>
+                 <item row="0" column="3"><widget class="QFrame" name="dashStatMaintenanceMachines"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="dashStatMaintenanceMachinesLayout"><item><widget class="QLabel" name="dashLabelMaintenanceMachines"><property name="text"><string>Máy đang bảo trì</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="dashValueMaintenanceMachines"><property name="text"><string>2</string></property><property name="styleSheet"><string notr="true">font-size:24px;font-weight:900;color:#6B7280;</string></property></widget></item></layout></widget></item>
+                 <item row="0" column="4"><widget class="QFrame" name="dashStatRevenueToday"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="dashStatRevenueTodayLayout"><item><widget class="QLabel" name="dashLabelRevenueToday"><property name="text"><string>Doanh thu hôm nay</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="dashValueRevenueToday"><property name="text"><string>1.250.000 đ</string></property><property name="styleSheet"><string notr="true">font-size:24px;font-weight:900;color:#0066CC;</string></property></widget></item></layout></widget></item>
+                 <item row="0" column="5"><widget class="QFrame" name="dashStatPlayingCustomers"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="dashStatPlayingCustomersLayout"><item><widget class="QLabel" name="dashLabelPlayingCustomers"><property name="text"><string>Khách đang chơi</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="dashValuePlayingCustomers"><property name="text"><string>18</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+                </layout>
+               </item>
+               <item>
+                <layout class="QHBoxLayout" name="dashboardMainLayout">
+                 <property name="spacing"><number>14</number></property>
+                 <item>
+                  <layout class="QVBoxLayout" name="dashboardLeftLayout">
+                   <property name="spacing"><number>14</number></property>
+                   <item>
+                    <widget class="QFrame" name="machineMapFrame">
+                     <property name="class" stdset="0"><string>panelFrame</string></property>
+                     <layout class="QVBoxLayout" name="machineMapLayout">
+                      <item><widget class="QLabel" name="labelMachineMapTitle"><property name="text"><string>Sơ đồ trạng thái máy</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+                      <item>
+                       <layout class="QGridLayout" name="machineMapGrid">
+                        <property name="spacing"><number>10</number></property>
+                        <item row="0" column="0"><widget class="QFrame" name="machinePC01"><property name="styleSheet"><string notr="true">background:#FEE2E2;border:1px solid #FCA5A5;border-radius:10px;</string></property><layout class="QVBoxLayout" name="machinePC01Layout"><item><widget class="QLabel" name="labelPC01Name"><property name="text"><string>PC01</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string notr="true">font-size:18px;font-weight:900;color:#991B1B;</string></property></widget></item><item><widget class="QLabel" name="labelPC01State"><property name="text"><string>Đang sử dụng</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item></layout></widget></item>
+                        <item row="0" column="1"><widget class="QFrame" name="machinePC02"><property name="styleSheet"><string notr="true">background:#DCFCE7;border:1px solid #86EFAC;border-radius:10px;</string></property><layout class="QVBoxLayout" name="machinePC02Layout"><item><widget class="QLabel" name="labelPC02Name"><property name="text"><string>PC02</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string notr="true">font-size:18px;font-weight:900;color:#166534;</string></property></widget></item><item><widget class="QLabel" name="labelPC02State"><property name="text"><string>Trống</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item></layout></widget></item>
+                        <item row="0" column="2"><widget class="QFrame" name="machinePC03"><property name="styleSheet"><string notr="true">background:#F3F4F6;border:1px solid #D1D5DB;border-radius:10px;</string></property><layout class="QVBoxLayout" name="machinePC03Layout"><item><widget class="QLabel" name="labelPC03Name"><property name="text"><string>PC03</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string notr="true">font-size:18px;font-weight:900;color:#4B5563;</string></property></widget></item><item><widget class="QLabel" name="labelPC03State"><property name="text"><string>Bảo trì</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item></layout></widget></item>
+                        <item row="0" column="3"><widget class="QFrame" name="machinePC04"><property name="styleSheet"><string notr="true">background:#FEF3C7;border:1px solid #FACC15;border-radius:10px;</string></property><layout class="QVBoxLayout" name="machinePC04Layout"><item><widget class="QLabel" name="labelPC04Name"><property name="text"><string>PC04</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string notr="true">font-size:18px;font-weight:900;color:#92400E;</string></property></widget></item><item><widget class="QLabel" name="labelPC04State"><property name="text"><string>Sắp hết giờ</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item></layout></widget></item>
+                        <item row="1" column="0"><widget class="QFrame" name="machinePC05"><property name="styleSheet"><string notr="true">background:#FEE2E2;border:1px solid #FCA5A5;border-radius:10px;</string></property><layout class="QVBoxLayout" name="machinePC05Layout"><item><widget class="QLabel" name="labelPC05Name"><property name="text"><string>PC05</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string notr="true">font-size:18px;font-weight:900;color:#991B1B;</string></property></widget></item><item><widget class="QLabel" name="labelPC05State"><property name="text"><string>Đang sử dụng</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item></layout></widget></item>
+                        <item row="1" column="1"><widget class="QFrame" name="machinePC06"><property name="styleSheet"><string notr="true">background:#DCFCE7;border:1px solid #86EFAC;border-radius:10px;</string></property><layout class="QVBoxLayout" name="machinePC06Layout"><item><widget class="QLabel" name="labelPC06Name"><property name="text"><string>PC06</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string notr="true">font-size:18px;font-weight:900;color:#166534;</string></property></widget></item><item><widget class="QLabel" name="labelPC06State"><property name="text"><string>Trống</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item></layout></widget></item>
+                        <item row="1" column="2"><widget class="QFrame" name="machinePC07"><property name="styleSheet"><string notr="true">background:#FEF3C7;border:1px solid #FACC15;border-radius:10px;</string></property><layout class="QVBoxLayout" name="machinePC07Layout"><item><widget class="QLabel" name="labelPC07Name"><property name="text"><string>PC07</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string notr="true">font-size:18px;font-weight:900;color:#92400E;</string></property></widget></item><item><widget class="QLabel" name="labelPC07State"><property name="text"><string>Sắp hết giờ</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item></layout></widget></item>
+                        <item row="1" column="3"><widget class="QFrame" name="machinePC08"><property name="styleSheet"><string notr="true">background:#FEE2E2;border:1px solid #FCA5A5;border-radius:10px;</string></property><layout class="QVBoxLayout" name="machinePC08Layout"><item><widget class="QLabel" name="labelPC08Name"><property name="text"><string>PC08</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string notr="true">font-size:18px;font-weight:900;color:#991B1B;</string></property></widget></item><item><widget class="QLabel" name="labelPC08State"><property name="text"><string>Đang sử dụng</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item></layout></widget></item>
+                       </layout>
+                      </item>
+                     </layout>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QFrame" name="recentServiceFrame">
+                     <property name="class" stdset="0"><string>panelFrame</string></property>
+                     <layout class="QVBoxLayout" name="recentServiceLayout">
+                      <item><widget class="QLabel" name="labelRecentServiceTitle"><property name="text"><string>Đơn dịch vụ gần đây</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+                      <item>
+                       <widget class="QTableWidget" name="tableRecentServices">
+                        <property name="rowCount"><number>4</number></property>
+                        <property name="columnCount"><number>5</number></property>
+                        <column><property name="text"><string>Máy gọi món</string></property></column>
+                        <column><property name="text"><string>Tên dịch vụ</string></property></column>
+                        <column><property name="text"><string>Số lượng</string></property></column>
+                        <column><property name="text"><string>Trạng thái</string></property></column>
+                        <column><property name="text"><string>Tổng tiền</string></property></column>
+                        <item row="0" column="0"><property name="text"><string>PC01</string></property></item><item row="0" column="1"><property name="text"><string>Trà đào</string></property></item><item row="0" column="2"><property name="text"><string>2</string></property></item><item row="0" column="3"><property name="text"><string>Đang xử lý</string></property></item><item row="0" column="4"><property name="text"><string>50.000 đ</string></property></item>
+                        <item row="1" column="0"><property name="text"><string>PC05</string></property></item><item row="1" column="1"><property name="text"><string>Mì ly</string></property></item><item row="1" column="2"><property name="text"><string>1</string></property></item><item row="1" column="3"><property name="text"><string>Đã giao</string></property></item><item row="1" column="4"><property name="text"><string>25.000 đ</string></property></item>
+                        <item row="2" column="0"><property name="text"><string>PC08</string></property></item><item row="2" column="1"><property name="text"><string>Nước suối</string></property></item><item row="2" column="2"><property name="text"><string>3</string></property></item><item row="2" column="3"><property name="text"><string>Chờ thanh toán</string></property></item><item row="2" column="4"><property name="text"><string>30.000 đ</string></property></item>
+                        <item row="3" column="0"><property name="text"><string>PC04</string></property></item><item row="3" column="1"><property name="text"><string>Thẻ Garena</string></property></item><item row="3" column="2"><property name="text"><string>1</string></property></item><item row="3" column="3"><property name="text"><string>Đã giao</string></property></item><item row="3" column="4"><property name="text"><string>100.000 đ</string></property></item>
+                       </widget>
+                      </item>
+                     </layout>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                 <item>
+                  <layout class="QVBoxLayout" name="dashboardRightLayout">
+                   <property name="spacing"><number>14</number></property>
+                   <item>
+                    <widget class="QFrame" name="quickAlertFrame">
+                     <property name="minimumSize"><size><width>360</width><height>0</height></size></property>
+                     <property name="class" stdset="0"><string>panelFrame</string></property>
+                     <layout class="QVBoxLayout" name="quickAlertLayout">
+                      <item><widget class="QLabel" name="labelAlertTitle"><property name="text"><string>Cảnh báo nhanh</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+                      <item><widget class="QLabel" name="alertPC04"><property name="text"><string>PC04 sắp hết giờ trong 05 phút</string></property><property name="styleSheet"><string notr="true">background:#FEF3C7;color:#92400E;border-radius:8px;padding:8px;font-weight:700;</string></property></widget></item>
+                      <item><widget class="QLabel" name="alertPC03"><property name="text"><string>PC03 đang lỗi chuột - cần kiểm tra</string></property><property name="styleSheet"><string notr="true">background:#F3F4F6;color:#4B5563;border-radius:8px;padding:8px;font-weight:700;</string></property></widget></item>
+                      <item><widget class="QLabel" name="alertCustomerBalance"><property name="text"><string>Khách PC07 sắp hết tiền trong tài khoản</string></property><property name="styleSheet"><string notr="true">background:#FFEDD5;color:#C2410C;border-radius:8px;padding:8px;font-weight:700;</string></property></widget></item>
+                      <item><widget class="QLabel" name="alertServiceOrder"><property name="text"><string>2 đơn dịch vụ chưa xử lý</string></property><property name="styleSheet"><string notr="true">background:#E0F2FE;color:#0369A1;border-radius:8px;padding:8px;font-weight:700;</string></property></widget></item>
+                      <item><widget class="QLabel" name="alertLowStock"><property name="text"><string>Nước tăng lực sắp hết tồn kho</string></property><property name="styleSheet"><string notr="true">background:#FEF3C7;color:#92400E;border-radius:8px;padding:8px;font-weight:700;</string></property></widget></item>
+                     </layout>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QFrame" name="activityFrame">
+                     <property name="class" stdset="0"><string>panelFrame</string></property>
+                     <layout class="QVBoxLayout" name="activityLayout">
+                      <item><widget class="QLabel" name="labelActivityTitle"><property name="text"><string>Hoạt động gần đây</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+                      <item><widget class="QLabel" name="activityList"><property name="text"><string>10:15 - Khách bắt đầu chơi tại PC01
+10:08 - Khách nạp tiền 200.000 đ
+10:02 - Khách thanh toán hóa đơn PC05
+09:55 - Nhân viên mở máy PC08
+09:40 - PC03 chuyển sang bảo trì</string></property><property name="styleSheet"><string notr="true">line-height:160%;color:#1F2937;font-weight:600;</string></property></widget></item>
+                     </layout>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QFrame" name="revenueChartFrame">
+                     <property name="class" stdset="0"><string>chartFrame</string></property>
+                     <layout class="QVBoxLayout" name="revenueChartLayout">
+                      <item><widget class="QLabel" name="labelRevenueChartTitle"><property name="text"><string>Biểu đồ doanh thu 7 ngày gần nhất</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+                      <item><widget class="QLabel" name="labelRevenueChartFake"><property name="text"><string>T2  820k  ██████
+T3  1.1m  ████████
+T4  950k  ███████
+T5  1.4m  ██████████
+T6  1.2m  █████████
+T7  1.8m  █████████████
+CN  1.6m  ███████████</string></property><property name="styleSheet"><string notr="true">background:#F8FBFF;border:1px solid #D8E2EF;border-radius:10px;padding:10px;color:#003B73;font-weight:800;font-family:Consolas, monospace;</string></property></widget></item>
+                     </layout>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                </layout>
+               </item>
+              </layout>
+             </widget>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pageWorkstation">
+          <layout class="QVBoxLayout" name="pageWorkstationLayout">
+           <property name="leftMargin">
+            <number>22</number>
+           </property>
+           <property name="topMargin">
+            <number>20</number>
+           </property>
+           <property name="rightMargin">
+            <number>22</number>
+           </property>
+           <property name="bottomMargin">
+            <number>20</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="titleWorkstation">
+             <property name="text">
+              <string>Quản lý máy trạm</string>
+             </property>
+             <property name="class" stdset="0">
+              <string>pageTitle</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="workstationStatsLayout">
+             <item>
+              <widget class="QFrame" name="cardTotalWorkstation">
+               <property name="class" stdset="0">
+                <string>cardFrame</string>
+               </property>
+               <layout class="QVBoxLayout" name="cardTotalWorkstationLayout">
+                <item><widget class="QLabel" name="labelTotalWorkstation"><property name="text"><string>Tổng số máy</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item>
+                <item><widget class="QLabel" name="valueTotalWorkstation"><property name="text"><string>40</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QFrame" name="cardUsingWorkstation">
+               <property name="class" stdset="0"><string>cardFrame</string></property>
+               <layout class="QVBoxLayout" name="cardUsingWorkstationLayout">
+                <item><widget class="QLabel" name="labelUsingWorkstation"><property name="text"><string>Máy đang sử dụng</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item>
+                <item><widget class="QLabel" name="valueUsingWorkstation"><property name="text"><string>18</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QFrame" name="cardEmptyWorkstation">
+               <property name="class" stdset="0"><string>cardFrame</string></property>
+               <layout class="QVBoxLayout" name="cardEmptyWorkstationLayout">
+                <item><widget class="QLabel" name="labelEmptyWorkstation"><property name="text"><string>Máy trống</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item>
+                <item><widget class="QLabel" name="valueEmptyWorkstation"><property name="text"><string>15</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QFrame" name="cardMaintenanceWorkstation">
+               <property name="class" stdset="0"><string>cardFrame</string></property>
+               <layout class="QVBoxLayout" name="cardMaintenanceWorkstationLayout">
+                <item><widget class="QLabel" name="labelMaintenanceWorkstation"><property name="text"><string>Máy bảo trì</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item>
+                <item><widget class="QLabel" name="valueMaintenanceWorkstation"><property name="text"><string>2</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QFrame" name="cardLockedWorkstation">
+               <property name="class" stdset="0"><string>cardFrame</string></property>
+               <layout class="QVBoxLayout" name="cardLockedWorkstationLayout">
+                <item><widget class="QLabel" name="labelLockedWorkstation"><property name="text"><string>Máy đang khóa</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item>
+                <item><widget class="QLabel" name="valueLockedWorkstation"><property name="text"><string>5</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item>
+               </layout>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QFrame" name="workstationFilterFrame">
+             <property name="class" stdset="0"><string>panelFrame</string></property>
+             <layout class="QHBoxLayout" name="workstationFilterLayout">
+              <item><widget class="QLineEdit" name="lineEditWorkstationSearch"><property name="placeholderText"><string>Nhập mã máy hoặc tên khách hàng...</string></property></widget></item>
+              <item><widget class="QComboBox" name="comboWorkstationType"><item><property name="text"><string>Tất cả LOAIMAY</string></property></item><item><property name="text"><string>THƯỜNG</string></property></item><item><property name="text"><string>VIP</string></property></item></widget></item>
+              <item><widget class="QComboBox" name="comboWorkstationStatus"><item><property name="text"><string>Tất cả TRANGTHAI</string></property></item><item><property name="text"><string>TRỐNG</string></property></item><item><property name="text"><string>ĐANG SỬ DỤNG</string></property></item><item><property name="text"><string>BẢO TRÌ</string></property></item><item><property name="text"><string>KHÓA</string></property></item></widget></item>
+              <item><widget class="QPushButton" name="btnAddWorkstation"><property name="text"><string>+ Thêm máy</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item>
+              <item><widget class="QPushButton" name="btnExportWorkstation"><property name="text"><string>Xuất danh sách</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="workstationBodyLayout">
+             <item>
+              <widget class="QScrollArea" name="scrollAreaWorkstations">
+               <property name="widgetResizable"><bool>true</bool></property>
+               <widget class="QWidget" name="scrollAreaWorkstationsContent">
+                <layout class="QGridLayout" name="gridWorkstations">
+                 <property name="spacing"><number>12</number></property>
+                 <item row="0" column="0">
+                  <widget class="QFrame" name="cardPC01">
+                   <property name="class" stdset="0"><string>cardFrame</string></property>
+                   <layout class="QVBoxLayout" name="layoutPC01">
+                    <item><widget class="QLabel" name="labelPC01"><property name="text"><string>PC01</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC01VIP"><property name="text"><string>VIP</string></property><property name="class" stdset="0"><string>statusVip</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC01Status"><property name="text"><string>Đang sử dụng</string></property><property name="class" stdset="0"><string>statusUsing</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC01User"><property name="text"><string>Nguyễn Văn A - 01:25:30</string></property></widget></item>
+                    <item><layout class="QGridLayout" name="buttonsPC01"><item row="0" column="0"><widget class="QPushButton" name="btnPC01Open"><property name="text"><string>Mở máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="0" column="1"><widget class="QPushButton" name="btnPC01Lock"><property name="text"><string>Khóa máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="0"><widget class="QPushButton" name="btnPC01Move"><property name="text"><string>Chuyển máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="1"><widget class="QPushButton" name="btnPC01Maintenance"><property name="text"><string>Bảo trì</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="2" column="0" colspan="2"><widget class="QPushButton" name="btnPC01Detail"><property name="text"><string>Chi tiết</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item></layout></item>
+                   </layout>
+                  </widget>
+                 </item>
+                 <item row="0" column="1">
+                  <widget class="QFrame" name="cardPC02">
+                   <property name="class" stdset="0"><string>cardFrame</string></property>
+                   <layout class="QVBoxLayout" name="layoutPC02">
+                    <item><widget class="QLabel" name="labelPC02"><property name="text"><string>PC02</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC02Status"><property name="text"><string>Trống</string></property><property name="class" stdset="0"><string>statusEmpty</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC02User"><property name="text"><string>Sẵn sàng phục vụ</string></property></widget></item>
+                    <item><layout class="QGridLayout" name="buttonsPC02"><item row="0" column="0"><widget class="QPushButton" name="btnPC02Open"><property name="text"><string>Mở máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="0" column="1"><widget class="QPushButton" name="btnPC02Lock"><property name="text"><string>Khóa máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="0"><widget class="QPushButton" name="btnPC02Move"><property name="text"><string>Chuyển máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="1"><widget class="QPushButton" name="btnPC02Maintenance"><property name="text"><string>Bảo trì</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="2" column="0" colspan="2"><widget class="QPushButton" name="btnPC02Detail"><property name="text"><string>Chi tiết</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item></layout></item>
+                   </layout>
+                  </widget>
+                 </item>
+                 <item row="0" column="2">
+                  <widget class="QFrame" name="cardPC03">
+                   <property name="class" stdset="0"><string>cardFrame</string></property>
+                   <layout class="QVBoxLayout" name="layoutPC03">
+                    <item><widget class="QLabel" name="labelPC03"><property name="text"><string>PC03</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC03VIP"><property name="text"><string>VIP</string></property><property name="class" stdset="0"><string>statusVip</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC03Status"><property name="text"><string>Bảo trì</string></property><property name="class" stdset="0"><string>statusMaintenance</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC03User"><property name="text"><string>Đang kiểm tra thiết bị</string></property></widget></item>
+                    <item><layout class="QGridLayout" name="buttonsPC03"><item row="0" column="0"><widget class="QPushButton" name="btnPC03Open"><property name="text"><string>Mở máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="0" column="1"><widget class="QPushButton" name="btnPC03Lock"><property name="text"><string>Khóa máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="0"><widget class="QPushButton" name="btnPC03Move"><property name="text"><string>Chuyển máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="1"><widget class="QPushButton" name="btnPC03Maintenance"><property name="text"><string>Bảo trì</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="2" column="0" colspan="2"><widget class="QPushButton" name="btnPC03Detail"><property name="text"><string>Chi tiết</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item></layout></item>
+                   </layout>
+                  </widget>
+                 </item>
+                 <item row="0" column="3">
+                  <widget class="QFrame" name="cardPC04">
+                   <property name="class" stdset="0"><string>cardFrame</string></property>
+                   <layout class="QVBoxLayout" name="layoutPC04">
+                    <item><widget class="QLabel" name="labelPC04"><property name="text"><string>PC04</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC04Status"><property name="text"><string>KHÓA</string></property><property name="class" stdset="0"><string>statusLocked</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC04User"><property name="text"><string>Trần Minh C - 00:15:45</string></property></widget></item>
+                    <item><layout class="QGridLayout" name="buttonsPC04"><item row="0" column="0"><widget class="QPushButton" name="btnPC04Open"><property name="text"><string>Mở máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="0" column="1"><widget class="QPushButton" name="btnPC04Lock"><property name="text"><string>Khóa máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="0"><widget class="QPushButton" name="btnPC04Move"><property name="text"><string>Chuyển máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="1"><widget class="QPushButton" name="btnPC04Maintenance"><property name="text"><string>Bảo trì</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="2" column="0" colspan="2"><widget class="QPushButton" name="btnPC04Detail"><property name="text"><string>Chi tiết</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item></layout></item>
+                   </layout>
+                  </widget>
+                 </item>
+                 <item row="1" column="0">
+                  <widget class="QFrame" name="cardPC05">
+                   <property name="class" stdset="0"><string>cardFrame</string></property>
+                   <layout class="QVBoxLayout" name="layoutPC05">
+                    <item><widget class="QLabel" name="labelPC05"><property name="text"><string>PC05</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC05VIP"><property name="text"><string>VIP</string></property><property name="class" stdset="0"><string>statusVip</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC05Status"><property name="text"><string>Đang sử dụng</string></property><property name="class" stdset="0"><string>statusUsing</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC05User"><property name="text"><string>Lê Hoàng Nam - 02:05:12</string></property></widget></item>
+                    <item><layout class="QGridLayout" name="buttonsPC05"><item row="0" column="0"><widget class="QPushButton" name="btnPC05Open"><property name="text"><string>Mở máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="0" column="1"><widget class="QPushButton" name="btnPC05Lock"><property name="text"><string>Khóa máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="0"><widget class="QPushButton" name="btnPC05Move"><property name="text"><string>Chuyển máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="1"><widget class="QPushButton" name="btnPC05Maintenance"><property name="text"><string>Bảo trì</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="2" column="0" colspan="2"><widget class="QPushButton" name="btnPC05Detail"><property name="text"><string>Chi tiết</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item></layout></item>
+                   </layout>
+                  </widget>
+                 </item>
+                 <item row="1" column="1">
+                  <widget class="QFrame" name="cardPC06">
+                   <property name="class" stdset="0"><string>cardFrame</string></property>
+                   <layout class="QVBoxLayout" name="layoutPC06">
+                    <item><widget class="QLabel" name="labelPC06"><property name="text"><string>PC06</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC06Status"><property name="text"><string>Trống</string></property><property name="class" stdset="0"><string>statusEmpty</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC06User"><property name="text"><string>Sẵn sàng phục vụ</string></property></widget></item>
+                    <item><layout class="QGridLayout" name="buttonsPC06"><item row="0" column="0"><widget class="QPushButton" name="btnPC06Open"><property name="text"><string>Mở máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="0" column="1"><widget class="QPushButton" name="btnPC06Lock"><property name="text"><string>Khóa máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="0"><widget class="QPushButton" name="btnPC06Move"><property name="text"><string>Chuyển máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="1"><widget class="QPushButton" name="btnPC06Maintenance"><property name="text"><string>Bảo trì</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="2" column="0" colspan="2"><widget class="QPushButton" name="btnPC06Detail"><property name="text"><string>Chi tiết</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item></layout></item>
+                   </layout>
+                  </widget>
+                 </item>
+                 <item row="1" column="2">
+                  <widget class="QFrame" name="cardPC07">
+                   <property name="class" stdset="0"><string>cardFrame</string></property>
+                   <layout class="QVBoxLayout" name="layoutPC07">
+                    <item><widget class="QLabel" name="labelPC07"><property name="text"><string>PC07</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC07Status"><property name="text"><string>KHÓA</string></property><property name="class" stdset="0"><string>statusLocked</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC07User"><property name="text"><string>Phạm Thị B - 00:45:10</string></property></widget></item>
+                    <item><layout class="QGridLayout" name="buttonsPC07"><item row="0" column="0"><widget class="QPushButton" name="btnPC07Open"><property name="text"><string>Mở máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="0" column="1"><widget class="QPushButton" name="btnPC07Lock"><property name="text"><string>Khóa máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="0"><widget class="QPushButton" name="btnPC07Move"><property name="text"><string>Chuyển máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="1"><widget class="QPushButton" name="btnPC07Maintenance"><property name="text"><string>Bảo trì</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="2" column="0" colspan="2"><widget class="QPushButton" name="btnPC07Detail"><property name="text"><string>Chi tiết</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item></layout></item>
+                   </layout>
+                  </widget>
+                 </item>
+                 <item row="1" column="3">
+                  <widget class="QFrame" name="cardPC08">
+                   <property name="class" stdset="0"><string>cardFrame</string></property>
+                   <layout class="QVBoxLayout" name="layoutPC08">
+                    <item><widget class="QLabel" name="labelPC08"><property name="text"><string>PC08</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC08VIP"><property name="text"><string>VIP</string></property><property name="class" stdset="0"><string>statusVip</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC08Status"><property name="text"><string>Đang sử dụng</string></property><property name="class" stdset="0"><string>statusUsing</string></property></widget></item>
+                    <item><widget class="QLabel" name="labelPC08User"><property name="text"><string>Hoàng Đức D - 03:12:05</string></property></widget></item>
+                    <item><layout class="QGridLayout" name="buttonsPC08"><item row="0" column="0"><widget class="QPushButton" name="btnPC08Open"><property name="text"><string>Mở máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="0" column="1"><widget class="QPushButton" name="btnPC08Lock"><property name="text"><string>Khóa máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="0"><widget class="QPushButton" name="btnPC08Move"><property name="text"><string>Chuyển máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="1" column="1"><widget class="QPushButton" name="btnPC08Maintenance"><property name="text"><string>Bảo trì</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item row="2" column="0" colspan="2"><widget class="QPushButton" name="btnPC08Detail"><property name="text"><string>Chi tiết</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item></layout></item>
+                   </layout>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </widget>
+             </item>
+             <item>
+              <widget class="QFrame" name="workstationControlPanel">
+               <property name="minimumSize"><size><width>220</width><height>0</height></size></property>
+               <property name="maximumSize"><size><width>260</width><height>16777215</height></size></property>
+               <property name="class" stdset="0"><string>panelFrame</string></property>
+               <layout class="QVBoxLayout" name="workstationControlLayout">
+                <item><widget class="QLabel" name="labelWorkstationControlTitle"><property name="text"><string>Điều khiển máy</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item>
+                <item><widget class="QPushButton" name="btnControlOpen"><property name="text"><string>Mở máy</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item>
+                <item><widget class="QPushButton" name="btnControlLock"><property name="text"><string>Khóa máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item>
+                <item><widget class="QPushButton" name="btnControlRestart"><property name="text"><string>Khởi động lại</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item>
+                <item><widget class="QPushButton" name="btnControlShutdown"><property name="text"><string>Tắt máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item>
+                <item><widget class="QPushButton" name="btnControlMessage"><property name="text"><string>Gửi tin nhắn</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item>
+                <item><widget class="QPushButton" name="btnControlMove"><property name="text"><string>Chuyển máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item>
+                <item><widget class="QPushButton" name="btnControlMaintenance"><property name="text"><string>Đặt bảo trì</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item>
+                <item><widget class="QPushButton" name="btnControlDetail"><property name="text"><string>Xem chi tiết</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item>
+                <item><spacer name="controlPanelSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item>
+               </layout>
+              </widget>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pageCustomer">
+          <layout class="QVBoxLayout" name="pageCustomerLayout">
+           <property name="leftMargin"><number>22</number></property><property name="topMargin"><number>20</number></property><property name="rightMargin"><number>22</number></property><property name="bottomMargin"><number>20</number></property>
+           <item><widget class="QLabel" name="titleCustomer"><property name="text"><string>Quản lý khách hàng</string></property><property name="class" stdset="0"><string>pageTitle</string></property></widget></item>
+           <item><layout class="QHBoxLayout" name="customerStatsLayout">
+            <item><widget class="QFrame" name="cardCustomerTotal"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutCustomerTotal"><item><widget class="QLabel" name="labelCustomerTotal"><property name="text"><string>Tổng khách hàng</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueCustomerTotal"><property name="text"><string>320</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+            <item><widget class="QFrame" name="cardCustomerVip"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutCustomerVip"><item><widget class="QLabel" name="labelCustomerVip"><property name="text"><string>Thành viên VIP</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueCustomerVip"><property name="text"><string>45</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+            <item><widget class="QFrame" name="cardCustomerActive"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutCustomerActive"><item><widget class="QLabel" name="labelCustomerActive"><property name="text"><string>Tài khoản đang hoạt động</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueCustomerActive"><property name="text"><string>280</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+            <item><widget class="QFrame" name="cardCustomerBalance"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutCustomerBalance"><item><widget class="QLabel" name="labelCustomerBalance"><property name="text"><string>Tổng số dư</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueCustomerBalance"><property name="text"><string>25.000.000 đ</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+           </layout></item>
+           <item><widget class="QFrame" name="customerFilterFrame"><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QHBoxLayout" name="customerFilterLayout">
+            <item><widget class="QLineEdit" name="lineEditCustomerSearch"><property name="placeholderText"><string>Tìm theo tên, số điện thoại, mã khách hàng...</string></property></widget></item>
+            <item><widget class="QComboBox" name="comboCustomerType"><item><property name="text"><string>Tất cả</string></property></item><item><property name="text"><string>Thường</string></property></item><item><property name="text"><string>Thành viên</string></property></item><item><property name="text"><string>VIP</string></property></item></widget></item>
+           </layout></widget></item>
+           <item><layout class="QHBoxLayout" name="customerActionLayout">
+            <item><widget class="QPushButton" name="btnCustomerAdd"><property name="text"><string>Thêm khách hàng</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item>
+            <item><widget class="QPushButton" name="btnCustomerEdit"><property name="text"><string>Sửa thông tin</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item>
+            <item><widget class="QPushButton" name="btnCustomerDelete"><property name="text"><string>Xóa khách hàng</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item>
+            <item><widget class="QPushButton" name="btnCustomerAccount"><property name="text"><string>Tạo tài khoản</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item>
+            <item><widget class="QPushButton" name="btnCustomerDeposit"><property name="text"><string>Nạp tiền</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item>
+           </layout></item>
+           <item><layout class="QHBoxLayout" name="customerBodyLayout">
+            <item><widget class="QTableWidget" name="tableCustomers"><property name="rowCount"><number>0</number></property><property name="columnCount"><number>10</number></property><column><property name="text"><string>Mã KH</string></property></column><column><property name="text"><string>Họ tên</string></property></column><column><property name="text"><string>Tài khoản</string></property></column><column><property name="text"><string>SĐT</string></property></column><column><property name="text"><string>Email</string></property></column><column><property name="text"><string>Số dư</string></property></column><column><property name="text"><string>Tổng giờ chơi</string></property></column><column><property name="text"><string>Ngày tạo</string></property></column><column><property name="text"><string>Trạng thái</string></property></column><column><property name="text"><string>Thao tác</string></property></column></widget></item>
+            <item><widget class="QFrame" name="quickDepositPanel"><property name="minimumSize"><size><width>260</width><height>0</height></size></property><property name="maximumSize"><size><width>300</width><height>16777215</height></size></property><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QVBoxLayout" name="quickDepositLayout"><item><widget class="QLabel" name="quickDepositTitle"><property name="text"><string>Nạp tiền nhanh</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item><item><widget class="QComboBox" name="comboDepositCustomer"><item><property name="text"><string>Chọn khách hàng</string></property></item></widget></item><item><widget class="QLineEdit" name="lineEditDepositAmount"><property name="placeholderText"><string>Số tiền nạp</string></property></widget></item><item><widget class="QComboBox" name="comboDepositMethod"><item><property name="text"><string>PHUONGTHUCTHANHTOAN</string></property></item><item><property name="text"><string>TIỀN MẶT</string></property></item><item><property name="text"><string>CHUYỂN KHOẢN</string></property></item><item><property name="text"><string>VÍ ĐIỆN TỬ</string></property></item></widget></item><item><widget class="QPushButton" name="btnConfirmDeposit"><property name="text"><string>Xác nhận nạp tiền</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item><item><spacer name="depositSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item></layout></widget></item>
+           </layout></item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pagePlaytime">
+          <layout class="QVBoxLayout" name="pagePlaytimeLayout">
+           <property name="leftMargin"><number>22</number></property><property name="topMargin"><number>20</number></property><property name="rightMargin"><number>22</number></property><property name="bottomMargin"><number>20</number></property>
+           <item><widget class="QLabel" name="titlePlaytime"><property name="text"><string>Quản lý thời gian chơi</string></property><property name="class" stdset="0"><string>pageTitle</string></property></widget></item>
+           <item><layout class="QHBoxLayout" name="playtimeStatsLayout">
+            <item><widget class="QFrame" name="cardPlayingSession"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutPlayingSession"><item><widget class="QLabel" name="labelPlayingSession"><property name="text"><string>Phiên đang chơi</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valuePlayingSession"><property name="text"><string>18</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+            <item><widget class="QFrame" name="cardTodayHours"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutTodayHours"><item><widget class="QLabel" name="labelTodayHours"><property name="text"><string>Tổng giờ hôm nay</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueTodayHours"><property name="text"><string>126 giờ</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+            <item><widget class="QFrame" name="cardUsingMachines"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutUsingMachines"><item><widget class="QLabel" name="labelUsingMachines"><property name="text"><string>Máy đang sử dụng</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueUsingMachines"><property name="text"><string>18</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+            <item><widget class="QFrame" name="cardFinishedSessions"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutFinishedSessions"><item><widget class="QLabel" name="labelFinishedSessions"><property name="text"><string>Phiên đã kết thúc</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueFinishedSessions"><property name="text"><string>52</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item>
+           </layout></item>
+           <item><widget class="QFrame" name="playtimeActionFrame"><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QHBoxLayout" name="playtimeActionLayout"><item><widget class="QComboBox" name="comboPlaytimeCustomer"><item><property name="text"><string>Chọn khách hàng</string></property></item></widget></item><item><widget class="QComboBox" name="comboPlaytimeMachine"><item><property name="text"><string>Chọn máy</string></property></item></widget></item><item><widget class="QPushButton" name="btnStartSession"><property name="text"><string>Bắt đầu phiên chơi</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnEndSession"><property name="text"><string>Kết thúc phiên chơi</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnMoveSession"><property name="text"><string>Chuyển máy</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item></layout></widget></item>
+           <item><layout class="QHBoxLayout" name="playtimeBodyLayout"><item><widget class="QTableWidget" name="tableActiveSessions"><property name="rowCount"><number>2</number></property><property name="columnCount"><number>9</number></property><column><property name="text"><string>Mã phiên</string></property></column><column><property name="text"><string>Khách hàng</string></property></column><column><property name="text"><string>Máy</string></property></column><column><property name="text"><string>Thời gian bắt đầu</string></property></column><column><property name="text"><string>Thời gian đã chơi</string></property></column><column><property name="text"><string>Giá/giờ</string></property></column><column><property name="text"><string>Tạm tính</string></property></column><column><property name="text"><string>Trạng thái</string></property></column><column><property name="text"><string>Thao tác</string></property></column></widget></item><item><widget class="QFrame" name="quickMonitorPanel"><property name="minimumSize"><size><width>260</width><height>0</height></size></property><property name="maximumSize"><size><width>300</width><height>16777215</height></size></property><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QVBoxLayout" name="quickMonitorLayout"><item><widget class="QLabel" name="quickMonitorTitle"><property name="text"><string>Theo dõi nhanh</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item><item><widget class="QLabel" name="quickMonitorList"><property name="text"><string>PC01 - Nguyễn Văn A - 01:25:30
+PC05 - Lê Hoàng Nam - 02:05:12
+PC08 - Hoàng Đức D - 03:12:05
+PC12 - Mai Anh - 00:35:40</string></property></widget></item><item><spacer name="quickMonitorSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item></layout></widget></item></layout></item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pagePayment">
+          <layout class="QVBoxLayout" name="pagePaymentLayout">
+           <property name="leftMargin"><number>22</number></property><property name="topMargin"><number>20</number></property><property name="rightMargin"><number>22</number></property><property name="bottomMargin"><number>20</number></property>
+           <item><widget class="QLabel" name="titlePayment"><property name="text"><string>Quản lý thanh toán</string></property><property name="class" stdset="0"><string>pageTitle</string></property></widget></item>
+           <item><layout class="QHBoxLayout" name="paymentStatsLayout"><item><widget class="QFrame" name="cardRevenueToday"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutRevenueToday"><item><widget class="QLabel" name="labelRevenueToday"><property name="text"><string>Doanh thu hôm nay</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueRevenueToday"><property name="text"><string>1.250.000 đ</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardInvoiceCount"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutInvoiceCount"><item><widget class="QLabel" name="labelInvoiceCount"><property name="text"><string>Số hóa đơn</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueInvoiceCount"><property name="text"><string>38</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardPaidCount"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutPaidCount"><item><widget class="QLabel" name="labelPaidCount"><property name="text"><string>Đã thanh toán</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valuePaidCount"><property name="text"><string>34</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardUnpaidCount"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutUnpaidCount"><item><widget class="QLabel" name="labelUnpaidCount"><property name="text"><string>Chưa thanh toán</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueUnpaidCount"><property name="text"><string>4</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item></layout></item>
+           <item><widget class="QFrame" name="invoiceFrame"><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QGridLayout" name="invoiceLayout"><item row="0" column="0"><widget class="QComboBox" name="comboInvoiceSession"><item><property name="text"><string>Chọn phiên chơi</string></property></item></widget></item><item row="0" column="1"><widget class="QLineEdit" name="lineEditHourMoney"><property name="placeholderText"><string>Tiền giờ chơi</string></property></widget></item><item row="0" column="2"><widget class="QLineEdit" name="lineEditServiceMoney"><property name="placeholderText"><string>Tiền dịch vụ</string></property></widget></item><item row="1" column="0"><widget class="QLineEdit" name="lineEditPromotionMoney"><property name="placeholderText"><string>Khuyến mãi</string></property></widget></item><item row="1" column="1"><widget class="QLineEdit" name="lineEditTotalMoney"><property name="placeholderText"><string>Tổng tiền</string></property></widget></item><item row="1" column="2"><widget class="QComboBox" name="comboPaymentMethod"><item><property name="text"><string>PHUONGTHUCTHANHTOAN</string></property></item><item><property name="text"><string>TIỀN MẶT</string></property></item><item><property name="text"><string>CHUYỂN KHOẢN</string></property></item><item><property name="text"><string>VÍ ĐIỆN TỬ</string></property></item><item><property name="text"><string>SỐ DƯ TÀI KHOẢN</string></property></item></widget></item></layout></widget></item>
+           <item><layout class="QHBoxLayout" name="paymentButtonsLayout"><item><widget class="QPushButton" name="btnCalculatePayment"><property name="text"><string>Tính tiền</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnPayInvoice"><property name="text"><string>Thanh toán</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnPrintInvoice"><property name="text"><string>In hóa đơn</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnCancelInvoice"><property name="text"><string>Hủy hóa đơn</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item><spacer name="paymentButtonSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item></layout></item>
+           <item><widget class="QTableWidget" name="tablePayments"><property name="rowCount"><number>2</number></property><property name="columnCount"><number>9</number></property><column><property name="text"><string>Mã hóa đơn</string></property></column><column><property name="text"><string>Khách hàng</string></property></column><column><property name="text"><string>Máy</string></property></column><column><property name="text"><string>Tiền giờ</string></property></column><column><property name="text"><string>Tiền dịch vụ</string></property></column><column><property name="text"><string>Giảm giá</string></property></column><column><property name="text"><string>Tổng tiền</string></property></column><column><property name="text"><string>Thời gian thanh toán</string></property></column><column><property name="text"><string>Trạng thái</string></property></column></widget></item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pageService">
+          <layout class="QVBoxLayout" name="pageServiceLayout">
+           <property name="leftMargin"><number>22</number></property><property name="topMargin"><number>20</number></property><property name="rightMargin"><number>22</number></property><property name="bottomMargin"><number>20</number></property>
+           <item><widget class="QLabel" name="titleService"><property name="text"><string>Quản lý dịch vụ</string></property><property name="class" stdset="0"><string>pageTitle</string></property></widget></item>
+           <item><layout class="QHBoxLayout" name="serviceStatsLayout"><item><widget class="QFrame" name="cardServiceTotal"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutServiceTotal"><item><widget class="QLabel" name="labelServiceTotal"><property name="text"><string>Tổng dịch vụ</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueServiceTotal"><property name="text"><string>85</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardFood"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutFood"><item><widget class="QLabel" name="labelFood"><property name="text"><string>Đồ ăn</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueFood"><property name="text"><string>25</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardDrink"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutDrink"><item><widget class="QLabel" name="labelDrink"><property name="text"><string>Nước uống</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueDrink"><property name="text"><string>35</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardGameCard"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutGameCard"><item><widget class="QLabel" name="labelGameCard"><property name="text"><string>Thẻ game</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueGameCard"><property name="text"><string>15</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardLowStock"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutLowStock"><item><widget class="QLabel" name="labelLowStock"><property name="text"><string>Sắp hết hàng</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueLowStock"><property name="text"><string>10</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item></layout></item>
+           <item><widget class="QFrame" name="serviceFilterFrame"><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QHBoxLayout" name="serviceFilterLayout"><item><widget class="QLineEdit" name="lineEditServiceSearch"><property name="placeholderText"><string>Tìm dịch vụ</string></property></widget></item><item><widget class="QComboBox" name="comboServiceType"><item><property name="text"><string>Đồ ăn</string></property></item><item><property name="text"><string>Nước uống</string></property></item><item><property name="text"><string>Thẻ game</string></property></item><item><property name="text"><string>Khác</string></property></item></widget></item></layout></widget></item>
+           <item><layout class="QHBoxLayout" name="serviceButtonsLayout"><item><widget class="QPushButton" name="btnAddService"><property name="text"><string>Thêm dịch vụ</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnEditService"><property name="text"><string>Sửa dịch vụ</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnDeleteService"><property name="text"><string>Xóa dịch vụ</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnUpdateStock"><property name="text"><string>Cập nhật số lượng</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnOrderForCustomer"><property name="text"><string>Gọi món cho khách</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item></layout></item>
+           <item><layout class="QHBoxLayout" name="serviceBodyLayout"><item><widget class="QTableWidget" name="tableServices"><property name="rowCount"><number>2</number></property><property name="columnCount"><number>7</number></property><column><property name="text"><string>Mã DV</string></property></column><column><property name="text"><string>Tên dịch vụ</string></property></column><column><property name="text"><string>Loại</string></property></column><column><property name="text"><string>Đơn giá</string></property></column><column><property name="text"><string>Số lượng tồn</string></property></column><column><property name="text"><string>Trạng thái</string></property></column><column><property name="text"><string>Thao tác</string></property></column></widget></item><item><widget class="QFrame" name="quickOrderPanel"><property name="minimumSize"><size><width>260</width><height>0</height></size></property><property name="maximumSize"><size><width>300</width><height>16777215</height></size></property><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QVBoxLayout" name="quickOrderLayout"><item><widget class="QLabel" name="quickOrderTitle"><property name="text"><string>Gọi món nhanh</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item><item><widget class="QComboBox" name="comboOrderTarget"><item><property name="text"><string>Chọn khách hàng hoặc máy</string></property></item></widget></item><item><widget class="QComboBox" name="comboOrderService"><item><property name="text"><string>Chọn dịch vụ</string></property></item></widget></item><item><widget class="QLineEdit" name="lineEditOrderQuantity"><property name="placeholderText"><string>Số lượng</string></property></widget></item><item><widget class="QLineEdit" name="lineEditOrderTotal"><property name="placeholderText"><string>Thành tiền</string></property></widget></item><item><widget class="QPushButton" name="btnAddToSession"><property name="text"><string>Thêm vào phiên chơi</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item><item><spacer name="quickOrderSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item></layout></widget></item></layout></item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pageGame">
+          <layout class="QVBoxLayout" name="pageGameLayout">
+           <property name="leftMargin"><number>22</number></property><property name="topMargin"><number>20</number></property><property name="rightMargin"><number>22</number></property><property name="bottomMargin"><number>20</number></property>
+           <item><widget class="QLabel" name="titleGame"><property name="text"><string>Quản lý game</string></property><property name="class" stdset="0"><string>pageTitle</string></property></widget></item>
+           <item><layout class="QHBoxLayout" name="gameStatsLayout"><item><widget class="QFrame" name="cardGameTotal"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutGameTotal"><item><widget class="QLabel" name="labelGameTotal"><property name="text"><string>Tổng số game</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueGameTotal"><property name="text"><string>120</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardOnlineGame"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutOnlineGame"><item><widget class="QLabel" name="labelOnlineGame"><property name="text"><string>Game online</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueOnlineGame"><property name="text"><string>70</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardOfflineGame"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutOfflineGame"><item><widget class="QLabel" name="labelOfflineGame"><property name="text"><string>Game offline</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueOfflineGame"><property name="text"><string>35</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardPopularGame"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutPopularGame"><item><widget class="QLabel" name="labelPopularGame"><property name="text"><string>Game phổ biến</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valuePopularGame"><property name="text"><string>15</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardUpdateGame"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutUpdateGame"><item><widget class="QLabel" name="labelUpdateGame"><property name="text"><string>Game cần cập nhật</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valueUpdateGame"><property name="text"><string>8</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item></layout></item>
+           <item><widget class="QFrame" name="gameFilterFrame"><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QHBoxLayout" name="gameFilterLayout"><item><widget class="QLineEdit" name="lineEditGameSearch"><property name="placeholderText"><string>Tìm game</string></property></widget></item><item><widget class="QComboBox" name="comboGameGenre"><item><property name="text"><string>MOBA</string></property></item><item><property name="text"><string>FPS</string></property></item><item><property name="text"><string>RPG</string></property></item><item><property name="text"><string>Offline</string></property></item><item><property name="text"><string>Casual</string></property></item></widget></item></layout></widget></item>
+           <item><layout class="QHBoxLayout" name="gameButtonsLayout"><item><widget class="QPushButton" name="btnAddGame"><property name="text"><string>Thêm game</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnEditGame"><property name="text"><string>Sửa game</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnDeleteGame"><property name="text"><string>Xóa game</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnUpdateInstallStatus"><property name="text"><string>Cập nhật tình trạng cài đặt</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item></layout></item>
+           <item><layout class="QHBoxLayout" name="gameBodyLayout"><item><widget class="QTableWidget" name="tableGames"><property name="rowCount"><number>2</number></property><property name="columnCount"><number>8</number></property><column><property name="text"><string>Mã game</string></property></column><column><property name="text"><string>Tên game</string></property></column><column><property name="text"><string>Thể loại</string></property></column><column><property name="text"><string>Dung lượng</string></property></column><column><property name="text"><string>Phiên bản</string></property></column><column><property name="text"><string>Trạng thái</string></property></column><column><property name="text"><string>Số máy đã cài</string></property></column><column><property name="text"><string>Thao tác</string></property></column></widget></item><item><widget class="QFrame" name="gameInstallPanel"><property name="minimumSize"><size><width>260</width><height>0</height></size></property><property name="maximumSize"><size><width>300</width><height>16777215</height></size></property><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QVBoxLayout" name="gameInstallLayout"><item><widget class="QLabel" name="gameInstallTitle"><property name="text"><string>Tình trạng cài đặt trên máy</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item><item><widget class="QComboBox" name="comboInstallGame"><item><property name="text"><string>Chọn game</string></property></item></widget></item><item><widget class="QLabel" name="labelInstalledMachines"><property name="text"><string>Máy đã cài: PC01, PC05, PC08</string></property></widget></item><item><widget class="QLabel" name="labelNotInstalledMachines"><property name="text"><string>Máy chưa cài: PC02, PC06, PC07</string></property></widget></item><item><widget class="QPushButton" name="btnInstallGame"><property name="text"><string>Cài đặt game</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnUninstallGame"><property name="text"><string>Gỡ game</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item><spacer name="gameInstallSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item></layout></widget></item></layout></item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pageAdmin">
+          <layout class="QVBoxLayout" name="pageAdminLayout">
+           <property name="leftMargin"><number>22</number></property><property name="topMargin"><number>20</number></property><property name="rightMargin"><number>22</number></property><property name="bottomMargin"><number>20</number></property>
+           <item><widget class="QLabel" name="titleAdmin"><property name="text"><string>Quản trị hệ thống</string></property><property name="class" stdset="0"><string>pageTitle</string></property></widget></item>
+           <item><layout class="QGridLayout" name="adminCardsLayout"><item row="0" column="0"><widget class="QFrame" name="cardSystemConfig"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutSystemConfig"><item><widget class="QLabel" name="labelSystemConfig"><property name="text"><string>Cấu hình hệ thống</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item></layout></widget></item><item row="0" column="1"><widget class="QFrame" name="cardPriceConfig"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutPriceConfig"><item><widget class="QLabel" name="labelPriceConfig"><property name="text"><string>Cấu hình giá</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item></layout></widget></item><item row="0" column="2"><widget class="QFrame" name="cardAdminAccount"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutAdminAccount"><item><widget class="QLabel" name="labelAdminAccount"><property name="text"><string>Quản lý tài khoản quản trị</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item></layout></widget></item><item row="1" column="0"><widget class="QFrame" name="cardPermission"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutPermission"><item><widget class="QLabel" name="labelPermission"><property name="text"><string>Phân quyền sử dụng</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item></layout></widget></item><item row="1" column="1"><widget class="QFrame" name="cardBackupRestore"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutBackupRestore"><item><widget class="QLabel" name="labelBackupRestore"><property name="text"><string>Sao lưu và khôi phục dữ liệu</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item></layout></widget></item><item row="1" column="2"><widget class="QFrame" name="cardSystemLog"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutSystemLog"><item><widget class="QLabel" name="labelSystemLog"><property name="text"><string>Nhật ký hệ thống</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item></layout></widget></item></layout></item>
+           <item><widget class="QFrame" name="priceConfigFrame"><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QHBoxLayout" name="priceConfigLayout"><item><widget class="QLineEdit" name="lineEditNormalPrice"><property name="placeholderText"><string>Giá máy thường/giờ</string></property></widget></item><item><widget class="QLineEdit" name="lineEditVipPrice"><property name="placeholderText"><string>Giá máy VIP/giờ</string></property></widget></item><item><widget class="QLineEdit" name="lineEditNightPrice"><property name="placeholderText"><string>Giá giờ ban đêm</string></property></widget></item><item><widget class="QPushButton" name="btnSavePriceConfig"><property name="text"><string>Lưu cấu hình giá</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item></layout></widget></item>
+           <item><layout class="QHBoxLayout" name="adminTablesLayout"><item><widget class="QTableWidget" name="tableAdminAccounts"><property name="columnCount"><number>5</number></property><column><property name="text"><string>Tài khoản</string></property></column><column><property name="text"><string>Họ tên</string></property></column><column><property name="text"><string>Vai trò</string></property></column><column><property name="text"><string>Trạng thái</string></property></column><column><property name="text"><string>Lần đăng nhập cuối</string></property></column></widget></item><item><widget class="QTableWidget" name="tableSystemLogs"><property name="columnCount"><number>6</number></property><column><property name="text"><string>Thời gian</string></property></column><column><property name="text"><string>Tài khoản</string></property></column><column><property name="text"><string>Hành động</string></property></column><column><property name="text"><string>Đối tượng</string></property></column><column><property name="text"><string>Nội dung</string></property></column><column><property name="text"><string>IP</string></property></column></widget></item></layout></item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pageReport">
+          <layout class="QVBoxLayout" name="pageReportLayout">
+           <property name="leftMargin"><number>22</number></property><property name="topMargin"><number>20</number></property><property name="rightMargin"><number>22</number></property><property name="bottomMargin"><number>20</number></property>
+           <item><widget class="QLabel" name="titleReport"><property name="text"><string>Báo cáo &amp; thống kê</string></property><property name="class" stdset="0"><string>pageTitle</string></property></widget></item>
+           <item><widget class="QFrame" name="reportFilterFrame"><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QHBoxLayout" name="reportFilterLayout"><item><widget class="QLineEdit" name="lineEditDateFrom"><property name="placeholderText"><string>Từ ngày</string></property></widget></item><item><widget class="QLineEdit" name="lineEditDateTo"><property name="placeholderText"><string>Đến ngày</string></property></widget></item><item><widget class="QComboBox" name="comboReportType"><item><property name="text"><string>Loại báo cáo</string></property></item><item><property name="text"><string>Doanh thu</string></property></item><item><property name="text"><string>Máy trạm</string></property></item><item><property name="text"><string>Dịch vụ</string></property></item></widget></item><item><widget class="QPushButton" name="btnViewReport"><property name="text"><string>Xem báo cáo</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnExportExcel"><property name="text"><string>Xuất Excel</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item></layout></widget></item>
+           <item><layout class="QHBoxLayout" name="reportStatsLayout"><item><widget class="QFrame" name="cardDailyRevenue"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutDailyRevenue"><item><widget class="QLabel" name="labelDailyRevenue"><property name="text"><string>Doanh thu ngày</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardMonthlyRevenue"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutMonthlyRevenue"><item><widget class="QLabel" name="labelMonthlyRevenue"><property name="text"><string>Doanh thu tháng</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardMachineHours"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutMachineHours"><item><widget class="QLabel" name="labelMachineHours"><property name="text"><string>Tổng giờ sử dụng máy</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardCustomerUse"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutCustomerUse"><item><widget class="QLabel" name="labelCustomerUse"><property name="text"><string>Số khách sử dụng</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardTopService"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutTopService"><item><widget class="QLabel" name="labelTopService"><property name="text"><string>Dịch vụ bán nhiều nhất</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item></layout></widget></item></layout></item>
+           <item><layout class="QGridLayout" name="chartGridLayout"><item row="0" column="0"><widget class="QFrame" name="chartRevenue"><property name="class" stdset="0"><string>chartFrame</string></property><layout class="QVBoxLayout" name="chartRevenueLayout"><item><widget class="QLabel" name="labelChartRevenue"><property name="text"><string>Biểu đồ doanh thu theo ngày</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item></layout></widget></item><item row="0" column="1"><widget class="QFrame" name="chartUsageTime"><property name="class" stdset="0"><string>chartFrame</string></property><layout class="QVBoxLayout" name="chartUsageTimeLayout"><item><widget class="QLabel" name="labelChartUsageTime"><property name="text"><string>Biểu đồ thời gian sử dụng máy</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item></layout></widget></item><item row="1" column="0"><widget class="QFrame" name="chartTopServices"><property name="class" stdset="0"><string>chartFrame</string></property><layout class="QVBoxLayout" name="chartTopServicesLayout"><item><widget class="QLabel" name="labelChartTopServices"><property name="text"><string>Biểu đồ dịch vụ bán nhiều</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item></layout></widget></item><item row="1" column="1"><widget class="QFrame" name="chartPeakHours"><property name="class" stdset="0"><string>chartFrame</string></property><layout class="QVBoxLayout" name="chartPeakHoursLayout"><item><widget class="QLabel" name="labelChartPeakHours"><property name="text"><string>Biểu đồ khung giờ đông khách</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item></layout></widget></item></layout></item>
+           <item><widget class="QTableWidget" name="tableReports"><property name="columnCount"><number>6</number></property><column><property name="text"><string>Ngày</string></property></column><column><property name="text"><string>Doanh thu</string></property></column><column><property name="text"><string>Số phiên chơi</string></property></column><column><property name="text"><string>Tổng giờ chơi</string></property></column><column><property name="text"><string>Dịch vụ bán ra</string></property></column><column><property name="text"><string>Số khách</string></property></column></widget></item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pagePromotion">
+          <layout class="QVBoxLayout" name="pagePromotionLayout">
+           <property name="leftMargin"><number>22</number></property><property name="topMargin"><number>20</number></property><property name="rightMargin"><number>22</number></property><property name="bottomMargin"><number>20</number></property>
+           <item><widget class="QLabel" name="titlePromotion"><property name="text"><string>Quản lý khuyến mãi</string></property><property name="class" stdset="0"><string>pageTitle</string></property></widget></item>
+           <item><layout class="QHBoxLayout" name="promotionStatsLayout"><item><widget class="QFrame" name="cardPromotionTotal"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutPromotionTotal"><item><widget class="QLabel" name="labelPromotionTotal"><property name="text"><string>Tổng khuyến mãi</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valuePromotionTotal"><property name="text"><string>20</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardPromotionActive"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutPromotionActive"><item><widget class="QLabel" name="labelPromotionActive"><property name="text"><string>Đang áp dụng</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valuePromotionActive"><property name="text"><string>8</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardPromotionExpiring"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutPromotionExpiring"><item><widget class="QLabel" name="labelPromotionExpiring"><property name="text"><string>Sắp hết hạn</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valuePromotionExpiring"><property name="text"><string>4</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item><item><widget class="QFrame" name="cardPromotionExpired"><property name="class" stdset="0"><string>cardFrame</string></property><layout class="QVBoxLayout" name="layoutPromotionExpired"><item><widget class="QLabel" name="labelPromotionExpired"><property name="text"><string>Đã hết hạn</string></property><property name="class" stdset="0"><string>cardTitle</string></property></widget></item><item><widget class="QLabel" name="valuePromotionExpired"><property name="text"><string>8</string></property><property name="class" stdset="0"><string>cardValue</string></property></widget></item></layout></widget></item></layout></item>
+           <item><widget class="QFrame" name="promotionFilterFrame"><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QHBoxLayout" name="promotionFilterLayout"><item><widget class="QLineEdit" name="lineEditPromotionSearch"><property name="placeholderText"><string>Tìm khuyến mãi</string></property></widget></item><item><widget class="QComboBox" name="comboPromotionStatus"><item><property name="text"><string>Tất cả TRANGTHAI</string></property></item><item><property name="text"><string>ÁP DỤNG</string></property></item><item><property name="text"><string>HẾT HẠN</string></property></item><item><property name="text"><string>NGỪNG ÁP DỤNG</string></property></item></widget></item><item><widget class="QComboBox" name="comboPromotionType"><item><property name="text"><string>Tất cả LOAIKHUYENMAI</string></property></item><item><property name="text"><string>PHẦN TRĂM</string></property></item><item><property name="text"><string>SỐ TIỀN</string></property></item></widget></item></layout></widget></item>
+           <item><layout class="QHBoxLayout" name="promotionButtonsLayout"><item><widget class="QPushButton" name="btnAddPromotion"><property name="text"><string>Thêm khuyến mãi</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnEditPromotion"><property name="text"><string>Sửa khuyến mãi</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnDeletePromotion"><property name="text"><string>Xóa khuyến mãi</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item><item><widget class="QPushButton" name="btnTogglePromotion"><property name="text"><string>Bật/tắt áp dụng</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item></layout></item>
+           <item><layout class="QHBoxLayout" name="promotionBodyLayout"><item><widget class="QTableWidget" name="tablePromotions"><property name="columnCount"><number>9</number></property><column><property name="text"><string>Mã KM</string></property></column><column><property name="text"><string>Tên khuyến mãi</string></property></column><column><property name="text"><string>Loại giảm giá</string></property></column><column><property name="text"><string>Giá trị giảm</string></property></column><column><property name="text"><string>Ngày bắt đầu</string></property></column><column><property name="text"><string>Ngày kết thúc</string></property></column><column><property name="text"><string>Điều kiện áp dụng</string></property></column><column><property name="text"><string>Trạng thái</string></property></column><column><property name="text"><string>Thao tác</string></property></column></widget></item><item><widget class="QFrame" name="promotionQuickPanel"><property name="minimumSize"><size><width>260</width><height>0</height></size></property><property name="maximumSize"><size><width>300</width><height>16777215</height></size></property><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QVBoxLayout" name="promotionQuickLayout"><item><widget class="QLabel" name="promotionQuickTitle"><property name="text"><string>Thiết lập nhanh</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item><item><widget class="QLineEdit" name="lineEditPromotionName"><property name="placeholderText"><string>Tên khuyến mãi</string></property></widget></item><item><widget class="QComboBox" name="comboQuickPromotionType"><item><property name="text"><string>LOAIKHUYENMAI</string></property></item><item><property name="text"><string>PHẦN TRĂM</string></property></item><item><property name="text"><string>SỐ TIỀN</string></property></item></widget></item><item><widget class="QLineEdit" name="lineEditPromotionValue"><property name="placeholderText"><string>Giá trị</string></property></widget></item><item><widget class="QLineEdit" name="lineEditPromotionTime"><property name="placeholderText"><string>Thời gian áp dụng</string></property></widget></item><item><widget class="QPushButton" name="btnSavePromotion"><property name="text"><string>Lưu khuyến mãi</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item><item><spacer name="promotionQuickSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item></layout></widget></item></layout></item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pagePrice">
+          <layout class="QVBoxLayout" name="pagePriceLayout">
+           <property name="leftMargin"><number>22</number></property><property name="topMargin"><number>20</number></property><property name="rightMargin"><number>22</number></property><property name="bottomMargin"><number>20</number></property>
+           <item><widget class="QLabel" name="titlePrice"><property name="text"><string>Cấu hình giá giờ chơi</string></property><property name="class" stdset="0"><string>pageTitle</string></property></widget></item>
+           <item><widget class="QFrame" name="priceFilterFrame"><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QHBoxLayout" name="priceFilterLayout"><item><widget class="QLineEdit" name="lineEditPriceSearch"><property name="placeholderText"><string>Tìm MABANGGIA, TENBANGGIA...</string></property></widget></item><item><widget class="QComboBox" name="comboPriceMachineType"><item><property name="text"><string>Tất cả LOAIMAY</string></property></item><item><property name="text"><string>THƯỜNG</string></property></item><item><property name="text"><string>VIP</string></property></item></widget></item><item><widget class="QPushButton" name="btnAddPrice"><property name="text"><string>Thêm bảng giá</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item></layout></widget></item>
+           <item><layout class="QHBoxLayout" name="priceBodyLayout"><item><widget class="QTableWidget" name="tablePriceConfigStandalone"><property name="rowCount"><number>0</number></property><property name="columnCount"><number>8</number></property><column><property name="text"><string>MABANGGIA</string></property></column><column><property name="text"><string>TENBANGGIA</string></property></column><column><property name="text"><string>LOAIMAY</string></property></column><column><property name="text"><string>GIATIEN</string></property></column><column><property name="text"><string>GIOBATDAU</string></property></column><column><property name="text"><string>GIOKETTHUC</string></property></column><column><property name="text"><string>TRANGTHAI</string></property></column><column><property name="text"><string>Thao tác</string></property></column></widget></item><item><widget class="QFrame" name="priceQuickPanel"><property name="minimumSize"><size><width>300</width><height>0</height></size></property><property name="maximumSize"><size><width>330</width><height>16777215</height></size></property><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QVBoxLayout" name="priceQuickLayout"><item><widget class="QLabel" name="priceQuickTitle"><property name="text"><string>Thông tin bảng giá</string></property><property name="class" stdset="0"><string>sectionTitle</string></property></widget></item><item><widget class="QLineEdit" name="lineEditMABANGGIA_Main"><property name="placeholderText"><string>MABANGGIA</string></property></widget></item><item><widget class="QComboBox" name="comboLOAIMAY_BANGGIA_Main"><item><property name="text"><string>LOAIMAY</string></property></item><item><property name="text"><string>THƯỜNG</string></property></item><item><property name="text"><string>VIP</string></property></item></widget></item><item><widget class="QLineEdit" name="lineEditGIATIEN_BANGGIA_Main"><property name="placeholderText"><string>GIATIEN - VNĐ/giờ</string></property></widget></item><item><widget class="QPushButton" name="btnSavePrice_Main"><property name="text"><string>Lưu bảng giá</string></property><property name="class" stdset="0"><string>primaryButton</string></property></widget></item><item><spacer name="priceQuickSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item></layout></widget></item></layout></item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pageSystemLog">
+          <layout class="QVBoxLayout" name="pageSystemLogLayout">
+           <property name="leftMargin"><number>22</number></property><property name="topMargin"><number>20</number></property><property name="rightMargin"><number>22</number></property><property name="bottomMargin"><number>20</number></property>
+           <item><widget class="QLabel" name="titleSystemLog"><property name="text"><string>Nhật ký hệ thống</string></property><property name="class" stdset="0"><string>pageTitle</string></property></widget></item>
+           <item><widget class="QFrame" name="systemLogFilterFrameStandalone"><property name="class" stdset="0"><string>panelFrame</string></property><layout class="QHBoxLayout" name="systemLogFilterLayoutStandalone"><item><widget class="QLineEdit" name="lineEditSystemLogSearchStandalone"><property name="placeholderText"><string>Tìm MANHATKY, tài khoản, hành động, đối tượng...</string></property></widget></item><item><widget class="QComboBox" name="comboSystemLogActionStandalone"><item><property name="text"><string>Tất cả HANHDONG</string></property></item><item><property name="text"><string>THÊM</string></property></item><item><property name="text"><string>SỬA</string></property></item><item><property name="text"><string>XÓA</string></property></item><item><property name="text"><string>THANH TOÁN</string></property></item></widget></item><item><widget class="QPushButton" name="btnRefreshSystemLogStandalone"><property name="text"><string>Làm mới</string></property><property name="class" stdset="0"><string>secondaryButton</string></property></widget></item></layout></widget></item>
+           <item><widget class="QTableWidget" name="tableSystemLogsStandalone"><property name="rowCount"><number>0</number></property><property name="columnCount"><number>8</number></property><column><property name="text"><string>MANHATKY</string></property></column><column><property name="text"><string>THOIGIAN</string></property></column><column><property name="text"><string>Tài khoản</string></property></column><column><property name="text"><string>HANHDONG</string></property></column><column><property name="text"><string>DOITUONG</string></property></column><column><property name="text"><string>NOIDUNG</string></property></column><column><property name="text"><string>IP</string></property></column><column><property name="text"><string>Kết quả</string></property></column></widget></item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+       <item>
+        <widget class="QFrame" name="footerFrame">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>40</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>40</height>
+          </size>
+         </property>
+         <layout class="QHBoxLayout" name="footerLayout">
+          <property name="leftMargin"><number>22</number></property>
+          <property name="rightMargin"><number>22</number></property>
+          <item>
+           <widget class="QLabel" name="labelCopyright">
+            <property name="text">
+             <string>Bản quyền © 2025 Game Cafe Manager</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="footerSpacer">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QLabel" name="labelConnection">
+            <property name="text">
+             <string>Kết nối: Online</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="labelBackup">
+            <property name="text">
+             <string>Sao lưu: OK</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources />
+ <connections />
+</ui>

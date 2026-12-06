@@ -1,0 +1,7 @@
+{
+  "template": "game_detail",
+  "title": "Chi tiết game",
+  "subtitle": "Xem GAME và danh sách MAY_GAME.",
+  "primary": "Đóng",
+  "mode": "detail"
+}

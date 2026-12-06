@@ -1,0 +1,7 @@
+{
+  "template": "session_end",
+  "title": "Tính tiền tạm thời",
+  "subtitle": "Hiển thị tiền giờ, tiền dịch vụ, giảm giá và tổng tiền tạm tính.",
+  "primary": "Cập nhật tạm tính",
+  "mode": "form"
+}

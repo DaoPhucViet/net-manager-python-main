@@ -1,0 +1,7 @@
+{
+  "template": "workstation_form",
+  "title": "Sửa máy trạm",
+  "subtitle": "Cập nhật TENMAY, LOAIMAY, TRANGTHAI, IP và ghi chú.",
+  "primary": "Lưu thay đổi",
+  "mode": "form"
+}

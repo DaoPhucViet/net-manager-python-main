@@ -1,0 +1,7 @@
+{
+  "template": "invoice_form",
+  "title": "Tạo hóa đơn phiên chơi",
+  "subtitle": "Tạo HOADON từ PHIENCHOI và cộng dịch vụ/khuyến mãi.",
+  "primary": "Tạo hóa đơn",
+  "mode": "form"
+}

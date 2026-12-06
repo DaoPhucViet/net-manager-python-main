@@ -1,0 +1,7 @@
+{
+  "template": "report",
+  "title": "Báo cáo khách hàng",
+  "subtitle": "Thống kê số lượng khách sử dụng.",
+  "primary": "Xem báo cáo",
+  "mode": "form"
+}

@@ -1,0 +1,48 @@
+{
+  "template": "service_form",
+  "title": "Thêm dịch vụ",
+  "subtitle": "Tạo DICHVU mới.",
+  "primary": "Thêm dịch vụ",
+  "mode": "form",
+  "fields": [
+    {
+      "name": "TENDICHVU",
+      "label": "TENDICHVU",
+      "kind": "text",
+      "required": true
+    },
+    {
+      "name": "LOAIDICHVU",
+      "label": "LOAIDICHVU",
+      "kind": "combo",
+      "required": true,
+      "options": [
+        "ĐỒ ĂN",
+        "NƯỚC UỐNG",
+        "THẺ GAME",
+        "KHÁC"
+      ]
+    },
+    {
+      "name": "DONGIA",
+      "label": "DONGIA",
+      "kind": "money",
+      "required": true
+    },
+    {
+      "name": "SOLUONGTON",
+      "label": "SOLUONGTON",
+      "kind": "number",
+      "required": true
+    },
+    {
+      "name": "TRANGTHAI",
+      "label": "TRANGTHAI",
+      "kind": "combo",
+      "options": [
+        "ĐANG BÁN",
+        "NGỪNG BÁN"
+      ]
+    }
+  ]
+}

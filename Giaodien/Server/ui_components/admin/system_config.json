@@ -1,0 +1,7 @@
+{
+  "template": "system_config",
+  "title": "Cấu hình hệ thống",
+  "subtitle": "Thiết lập thông tin quán và chính sách vận hành.",
+  "primary": "Lưu cấu hình",
+  "mode": "form"
+}

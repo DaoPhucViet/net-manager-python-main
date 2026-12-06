@@ -1,0 +1,7 @@
+{
+  "template": "deposit",
+  "title": "Nạp tiền từ màn hình thanh toán",
+  "subtitle": "Nạp số dư tài khoản khách hàng.",
+  "primary": "Nạp tiền",
+  "mode": "form"
+}

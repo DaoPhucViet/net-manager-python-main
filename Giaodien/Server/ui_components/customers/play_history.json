@@ -1,0 +1,7 @@
+{
+  "template": "history_table",
+  "title": "Lịch sử phiên chơi",
+  "subtitle": "Xem PHIENCHOI theo khách hàng.",
+  "primary": "Đóng",
+  "mode": "detail"
+}

@@ -1,0 +1,7 @@
+{
+  "template": "workstation_status",
+  "title": "Đổi trạng thái máy",
+  "subtitle": "Chuyển trạng thái TRỐNG, ĐANG SỬ DỤNG, BẢO TRÌ hoặc KHÓA.",
+  "primary": "Cập nhật trạng thái",
+  "mode": "form"
+}

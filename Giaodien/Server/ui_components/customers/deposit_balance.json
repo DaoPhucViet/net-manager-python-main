@@ -1,0 +1,7 @@
+{
+  "template": "deposit",
+  "title": "Nạp tiền tài khoản",
+  "subtitle": "Nạp số dư khách hàng và ghi nhận phương thức thanh toán.",
+  "primary": "Xác nhận nạp tiền",
+  "mode": "form"
+}

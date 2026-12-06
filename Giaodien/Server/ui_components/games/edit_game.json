@@ -1,0 +1,7 @@
+{
+  "template": "game_form",
+  "title": "Sửa game",
+  "subtitle": "Cập nhật GAME.",
+  "primary": "Lưu thay đổi",
+  "mode": "form"
+}

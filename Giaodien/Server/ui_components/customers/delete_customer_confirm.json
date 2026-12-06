@@ -1,0 +1,7 @@
+{
+  "template": "confirm_delete",
+  "title": "Xác nhận xóa khách hàng",
+  "subtitle": "Xóa khách hàng cần kiểm tra phiên chơi/hóa đơn liên quan.",
+  "primary": "Xóa khách hàng",
+  "mode": "form"
+}

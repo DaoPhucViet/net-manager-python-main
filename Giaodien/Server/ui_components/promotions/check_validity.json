@@ -1,0 +1,7 @@
+{
+  "template": "promotion_check",
+  "title": "Kiểm tra khuyến mãi còn hạn",
+  "subtitle": "Đối chiếu ngày bắt đầu/kết thúc và trạng thái.",
+  "primary": "Kiểm tra",
+  "mode": "form"
+}

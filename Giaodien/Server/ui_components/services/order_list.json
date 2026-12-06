@@ -1,0 +1,7 @@
+{
+  "template": "order_detail",
+  "title": "Danh sách đơn dịch vụ",
+  "subtitle": "Theo dõi DONDICHVU.",
+  "primary": "Đóng",
+  "mode": "detail"
+}

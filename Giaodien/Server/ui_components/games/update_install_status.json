@@ -1,0 +1,7 @@
+{
+  "template": "machine_game",
+  "title": "Cập nhật trạng thái cài đặt",
+  "subtitle": "Chuyển ĐÃ CÀI, LỖI, ĐANG CẬP NHẬT hoặc ĐÃ GỠ.",
+  "primary": "Cập nhật",
+  "mode": "form"
+}

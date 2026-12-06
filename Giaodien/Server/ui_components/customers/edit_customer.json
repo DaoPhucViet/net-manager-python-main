@@ -1,0 +1,7 @@
+{
+  "template": "customer_form",
+  "title": "Sửa khách hàng",
+  "subtitle": "Cập nhật thông tin KHACHHANG.",
+  "primary": "Lưu thay đổi",
+  "mode": "form"
+}

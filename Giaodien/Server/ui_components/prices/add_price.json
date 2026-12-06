@@ -1,0 +1,7 @@
+{
+  "template": "price_form",
+  "title": "Thêm khung giá",
+  "subtitle": "Tạo BANGGIA theo loại máy, loại ngày và khung giờ.",
+  "primary": "Thêm giá",
+  "mode": "form"
+}

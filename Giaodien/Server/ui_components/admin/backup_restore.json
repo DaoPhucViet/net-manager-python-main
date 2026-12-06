@@ -1,0 +1,7 @@
+{
+  "template": "backup_restore",
+  "title": "Sao lưu/khôi phục dữ liệu",
+  "subtitle": "Chỉ hoạt động khi backend có logic backup/restore.",
+  "primary": "Thực hiện",
+  "mode": "form"
+}
