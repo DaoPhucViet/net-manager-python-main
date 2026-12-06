@@ -1,0 +1,80 @@
+/* =============================================================================
+ * theme.qss — Global stylesheet for Server_Dashboard and Client_App
+ * -----------------------------------------------------------------------------
+ * Source of truth: server/app/views/theme.qss
+ * Auto-copied to:  client/app/views/theme.qss by server/app/views/_build_theme.py
+ *
+ * DO NOT EDIT the client copy directly. Any change made to the client copy
+ * will be overwritten on the next server start / build step. Edit this file
+ * (the server copy) and the build step will mirror the change to the client.
+ *
+ * This stylesheet implements the design tokens mandated by Requirements 1.1,
+ * 1.4 and 2.6 of the Game Cafe System Revamp:
+ *   - one @font-face family,
+ *   - one base font-size,
+ *   - four status colour tokens used by MachineCard widgets.
+ *
+ * Qt Style Sheets do not support CSS custom properties (--var). The four
+ * design tokens are therefore expressed as named selectors that map 1:1 to
+ * the logical token names. Any widget that needs to colour itself by status
+ * MUST set the dynamic property `status` to one of: idle | in-use | error |
+ * offline, and the matching `MachineCard[status="..."]` rule below will
+ * resolve to the correct token colour.
+ *
+ * Token mapping (Req 1.4):
+ *   --color-status-idle     -> MachineCard[status="idle"]     -> #06B6D4 (cyan)
+ *   --color-status-in-use   -> MachineCard[status="in-use"]   -> #16A34A (green)
+ *   --color-status-error    -> MachineCard[status="error"]    -> #F59E0B (amber)
+ *   --color-status-offline  -> MachineCard[status="offline"]  -> #64748B (grey)
+ *
+ * Font registration:
+ *   Qt Style Sheets ignore @font-face declarations. The custom font family
+ *   referenced below ("Game Cafe Sans") is loaded at application startup via
+ *   QFontDatabase.addApplicationFont(<path-to-ttf>). The @font-face comment
+ *   block keeps the intent visible to designers; the actual loading happens
+ *   in code. If the custom font fails to load, Qt falls back to Segoe UI /
+ *   Arial as listed in the font-family stack.
+ * ============================================================================= */
+
+/* @font-face {
+ *     font-family: "Game Cafe Sans";
+ *     src: url("fonts/GameCafeSans-Regular.ttf") format("truetype");
+ *     font-weight: normal;
+ *     font-style: normal;
+ * }
+ */
+
+/* ----- Base typography (Req 1.1, 2.6) ------------------------------------- */
+* {
+    font-family: "Game Cafe Sans", "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* ----- Status colour tokens (Req 1.4) ------------------------------------- */
+/* Token: --color-status-idle */
+MachineCard[status="idle"] {
+    background-color: #06B6D4;
+    border: 1px solid #0891B2;
+    color: #FFFFFF;
+}
+
+/* Token: --color-status-in-use */
+MachineCard[status="in-use"] {
+    background-color: #16A34A;
+    border: 1px solid #15803D;
+    color: #FFFFFF;
+}
+
+/* Token: --color-status-error */
+MachineCard[status="error"] {
+    background-color: #F59E0B;
+    border: 1px solid #B45309;
+    color: #1F2937;
+}
+
+/* Token: --color-status-offline */
+MachineCard[status="offline"] {
+    background-color: #64748B;
+    border: 1px solid #475569;
+    color: #E2E8F0;
+}
