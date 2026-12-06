@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ClientUtilitiesDialog</class>
+ <widget class="QDialog" name="ClientUtilitiesDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>720</width>
+    <height>540</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>620</width>
+    <height>460</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Hộp tiện ích</string>
+  </property>
+  <property name="modal">
+   <bool>true</bool>
+  </property>
+  <layout class="QVBoxLayout" name="utilitiesRootLayout">
+   <property name="spacing">
+    <number>12</number>
+   </property>
+   <property name="leftMargin">
+    <number>16</number>
+   </property>
+   <property name="topMargin">
+    <number>16</number>
+   </property>
+   <property name="rightMargin">
+    <number>16</number>
+   </property>
+   <property name="bottomMargin">
+    <number>16</number>
+   </property>
+   <item>
+    <widget class="QFrame" name="utilitiesHeaderFrame">
+     <property name="class" stdset="0">
+      <string>modalHeader</string>
+     </property>
+     <layout class="QVBoxLayout" name="utilitiesHeaderLayout">
+      <property name="leftMargin">
+       <number>16</number>
+      </property>
+      <property name="topMargin">
+       <number>12</number>
+      </property>
+      <property name="rightMargin">
+       <number>16</number>
+      </property>
+      <property name="bottomMargin">
+       <number>12</number>
+      </property>
+      <item>
+       <widget class="QLabel" name="labelUtilitiesTitle">
+        <property name="text">
+         <string>Hộp tiện ích</string>
+        </property>
+        <property name="class" stdset="0">
+         <string>headerTitle</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelUtilitiesSubtitle">
+        <property name="text">
+         <string>Các chức năng hệ thống chỉ kích hoạt khi có client native hoặc agent hỗ trợ</string>
+        </property>
+        <property name="class" stdset="0">
+         <string>headerSubtitle</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="utilitiesBodyLayout">
+     <property name="spacing">
+      <number>12</number>
+     </property>
+     <item>
+      <layout class="QVBoxLayout" name="displaySettingsLayout">
+       <property name="spacing">
+        <number>10</number>
+       </property>
+       <item>
+        <widget class="QGroupBox" name="groupDisplayInfo">
+         <property name="title">
+          <string>Thông tin hiển thị</string>
+         </property>
+         <layout class="QFormLayout" name="displayInfoFormLayout">
+          <property name="fieldGrowthPolicy">
+           <enum>QFormLayout::ExpandingFieldsGrow</enum>
+          </property>
+          <property name="rowWrapPolicy">
+           <enum>QFormLayout::WrapLongRows</enum>
+          </property>
+          <property name="verticalSpacing">
+           <number>10</number>
+          </property>
+          <item row="0" column="0">
+           <widget class="QLabel" name="labelCurrentResolutionTitle">
+            <property name="text">
+             <string>Độ phân giải hiện tại</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="lineEditCurrentResolution">
+            <property name="enabled">
+             <bool>false</bool>
+            </property>
+            <property name="placeholderText">
+             <string>Chờ client agent cập nhật</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="labelCurrentColorDepthTitle">
+            <property name="text">
+             <string>Tiêu chuẩn màu hiện tại</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLineEdit" name="lineEditCurrentColorDepth">
+            <property name="enabled">
+             <bool>false</bool>
+            </property>
+            <property name="placeholderText">
+             <string>Chờ client agent cập nhật</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QTableWidget" name="tableDisplayModes">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <property name="rowCount">
+          <number>0</number>
+         </property>
+         <property name="columnCount">
+          <number>4</number>
+         </property>
+         <column>
+          <property name="text">
+           <string>Độ phân giải</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Màu</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Tần số quét</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Trạng thái</string>
+          </property>
+         </column>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="labelDisplayModesEmpty">
+         <property name="text">
+          <string>Danh sách độ phân giải sẽ được cập nhật từ môi trường máy trạm nếu agent hỗ trợ.</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="class" stdset="0">
+          <string>notice</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="groupOtherUtilities">
+       <property name="minimumSize">
+        <size>
+         <width>260</width>
+         <height>0</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>300</width>
+         <height>16777215</height>
+        </size>
+       </property>
+       <property name="title">
+        <string>Các tiện ích khác</string>
+       </property>
+       <layout class="QVBoxLayout" name="otherUtilitiesLayout">
+        <property name="spacing">
+         <number>8</number>
+        </property>
+        <item>
+         <widget class="QPushButton" name="btnMouseSettings">
+          <property name="enabled">
+           <bool>false</bool>
+          </property>
+          <property name="toolTip">
+           <string>Chức năng cần client native/agent hỗ trợ</string>
+          </property>
+          <property name="text">
+           <string>Điều chỉnh thông số chuột</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>outlineButton</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btnKeyboardSettings">
+          <property name="enabled">
+           <bool>false</bool>
+          </property>
+          <property name="toolTip">
+           <string>Chức năng cần client native/agent hỗ trợ</string>
+          </property>
+          <property name="text">
+           <string>Điều chỉnh thông số bàn phím</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>outlineButton</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btnSystemTimeSettings">
+          <property name="enabled">
+           <bool>false</bool>
+          </property>
+          <property name="toolTip">
+           <string>Chức năng cần client native/agent hỗ trợ</string>
+          </property>
+          <property name="text">
+           <string>Điều chỉnh thời gian hệ thống</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>outlineButton</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btnGamingDevicesSettings">
+          <property name="enabled">
+           <bool>false</bool>
+          </property>
+          <property name="toolTip">
+           <string>Chức năng cần client native/agent hỗ trợ</string>
+          </property>
+          <property name="text">
+           <string>Các thiết bị chơi game khác</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>outlineButton</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btnThemeSettings">
+          <property name="enabled">
+           <bool>false</bool>
+          </property>
+          <property name="toolTip">
+           <string>Chức năng cần client native/agent hỗ trợ</string>
+          </property>
+          <property name="text">
+           <string>Thay đổi giao diện</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>outlineButton</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="otherUtilitiesSpacer">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>40</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelUtilitiesWarning">
+          <property name="text">
+           <string>Không tự can thiệp thiết bị hoặc thời gian hệ thống khi chưa có API/native agent an toàn.</string>
+          </property>
+          <property name="wordWrap">
+           <bool>true</bool>
+          </property>
+          <property name="class" stdset="0">
+           <string>notice</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="utilitiesButtonLayout">
+     <property name="spacing">
+      <number>10</number>
+     </property>
+     <item>
+      <spacer name="utilitiesButtonSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnCloseUtilities">
+       <property name="text">
+        <string>Đóng</string>
+       </property>
+       <property name="class" stdset="0">
+        <string>secondaryButton</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnApplyDisplayMode">
+       <property name="enabled">
+        <bool>false</bool>
+       </property>
+       <property name="toolTip">
+        <string>Chức năng cần client native/agent hỗ trợ</string>
+       </property>
+       <property name="text">
+        <string>Đồng ý</string>
+       </property>
+       <property name="class" stdset="0">
+        <string>primaryButton</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

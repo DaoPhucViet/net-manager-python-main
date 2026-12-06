@@ -1,0 +1,558 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ClientServiceOrderDialog</class>
+ <widget class="QDialog" name="ClientServiceOrderDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>980</width>
+    <height>680</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>820</width>
+    <height>560</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Gọi dịch vụ</string>
+  </property>
+  <property name="modal">
+   <bool>true</bool>
+  </property>
+  <layout class="QVBoxLayout" name="serviceOrderRootLayout">
+   <property name="spacing">
+    <number>12</number>
+   </property>
+   <property name="leftMargin">
+    <number>16</number>
+   </property>
+   <property name="topMargin">
+    <number>16</number>
+   </property>
+   <property name="rightMargin">
+    <number>16</number>
+   </property>
+   <property name="bottomMargin">
+    <number>16</number>
+   </property>
+   <item>
+    <widget class="QFrame" name="serviceHeaderFrame">
+     <property name="class" stdset="0">
+      <string>modalHeader</string>
+     </property>
+     <layout class="QHBoxLayout" name="serviceHeaderLayout">
+      <property name="leftMargin">
+       <number>16</number>
+      </property>
+      <property name="topMargin">
+       <number>12</number>
+      </property>
+      <property name="rightMargin">
+       <number>16</number>
+      </property>
+      <property name="bottomMargin">
+       <number>12</number>
+      </property>
+      <item>
+       <layout class="QVBoxLayout" name="serviceTitleLayout">
+        <property name="spacing">
+         <number>2</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="labelServiceTitle">
+          <property name="text">
+           <string>GỌI DỊCH VỤ</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>headerTitle</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelServiceSubtitle">
+          <property name="text">
+           <string>Dữ liệu bind từ DICHVU, đơn tạo vào DONDICHVU và CHITIETDONDICHVU</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>headerSubtitle</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <spacer name="serviceHeaderSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelCurrentMachineForService">
+        <property name="text">
+         <string>TENMAY</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+        <property name="class" stdset="0">
+         <string>headerSubtitle</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="serviceBodyLayout">
+     <property name="spacing">
+      <number>12</number>
+     </property>
+     <item>
+      <layout class="QVBoxLayout" name="serviceCatalogLayout">
+       <property name="spacing">
+        <number>10</number>
+       </property>
+       <item>
+        <layout class="QHBoxLayout" name="serviceSearchLayout">
+         <property name="spacing">
+          <number>8</number>
+         </property>
+         <item>
+          <widget class="QLineEdit" name="lineEditServiceSearch">
+           <property name="placeholderText">
+            <string>Tìm TENDICHVU hoặc MADICHVU...</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnRefreshServiceCatalog">
+           <property name="text">
+            <string>Làm mới</string>
+           </property>
+           <property name="class" stdset="0">
+            <string>secondaryButton</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QTabWidget" name="tabServiceTypes">
+         <property name="currentIndex">
+          <number>0</number>
+         </property>
+         <widget class="QWidget" name="tabFoodServices">
+          <attribute name="title">
+           <string>Thức ăn</string>
+          </attribute>
+          <layout class="QVBoxLayout" name="tabFoodServicesLayout">
+           <item>
+            <widget class="QTableWidget" name="tableFoodServices">
+             <property name="alternatingRowColors">
+              <bool>true</bool>
+             </property>
+             <property name="rowCount">
+              <number>0</number>
+             </property>
+             <property name="columnCount">
+              <number>5</number>
+             </property>
+             <column>
+              <property name="text">
+               <string>Tên dịch vụ</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Giá bán</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Tồn</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Trạng thái</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Thêm</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="tabDrinkServices">
+          <attribute name="title">
+           <string>Thức uống</string>
+          </attribute>
+          <layout class="QVBoxLayout" name="tabDrinkServicesLayout">
+           <item>
+            <widget class="QTableWidget" name="tableDrinkServices">
+             <property name="alternatingRowColors">
+              <bool>true</bool>
+             </property>
+             <property name="rowCount">
+              <number>0</number>
+             </property>
+             <property name="columnCount">
+              <number>5</number>
+             </property>
+             <column>
+              <property name="text">
+               <string>Tên dịch vụ</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Giá bán</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Tồn</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Trạng thái</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Thêm</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="tabGameCardServices">
+          <attribute name="title">
+           <string>Thẻ game</string>
+          </attribute>
+          <layout class="QVBoxLayout" name="tabGameCardServicesLayout">
+           <item>
+            <widget class="QTableWidget" name="tableGameCardServices">
+             <property name="alternatingRowColors">
+              <bool>true</bool>
+             </property>
+             <property name="rowCount">
+              <number>0</number>
+             </property>
+             <property name="columnCount">
+              <number>5</number>
+             </property>
+             <column>
+              <property name="text">
+               <string>Tên dịch vụ</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Giá bán</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Tồn</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Trạng thái</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Thêm</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="tabOtherServices">
+          <attribute name="title">
+           <string>Khác</string>
+          </attribute>
+          <layout class="QVBoxLayout" name="tabOtherServicesLayout">
+           <item>
+            <widget class="QTableWidget" name="tableOtherServices">
+             <property name="alternatingRowColors">
+              <bool>true</bool>
+             </property>
+             <property name="rowCount">
+              <number>0</number>
+             </property>
+             <property name="columnCount">
+              <number>5</number>
+             </property>
+             <column>
+              <property name="text">
+               <string>Tên dịch vụ</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Giá bán</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Tồn</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Trạng thái</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Thêm</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="labelServiceEmpty">
+         <property name="text">
+          <string>Chưa có dữ liệu dịch vụ. Backend cần trả danh sách DICHVU còn bán và còn tồn kho.</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="class" stdset="0">
+          <string>notice</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QProgressBar" name="progressServiceLoading">
+         <property name="visible">
+          <bool>false</bool>
+         </property>
+         <property name="minimum">
+          <number>0</number>
+         </property>
+         <property name="maximum">
+          <number>0</number>
+         </property>
+         <property name="format">
+          <string>Đang tải dịch vụ...</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="QFrame" name="serviceRequestPanel">
+       <property name="minimumSize">
+        <size>
+         <width>360</width>
+         <height>0</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>420</width>
+         <height>16777215</height>
+        </size>
+       </property>
+       <layout class="QVBoxLayout" name="serviceRequestLayout">
+        <property name="spacing">
+         <number>10</number>
+        </property>
+        <property name="leftMargin">
+         <number>12</number>
+        </property>
+        <property name="topMargin">
+         <number>12</number>
+        </property>
+        <property name="rightMargin">
+         <number>12</number>
+        </property>
+        <property name="bottomMargin">
+         <number>12</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="labelRequestedServicesTitle">
+          <property name="text">
+           <string>Danh sách dịch vụ yêu cầu</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>sectionTitle</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="tableRequestedServices">
+          <property name="alternatingRowColors">
+           <bool>true</bool>
+          </property>
+          <property name="rowCount">
+           <number>0</number>
+          </property>
+          <property name="columnCount">
+           <number>6</number>
+          </property>
+          <column>
+           <property name="text">
+            <string>Tên dịch vụ</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Số lượng</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Đơn vị</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Giá bán</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Thành tiền</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Xóa</string>
+           </property>
+          </column>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="serviceTotalLayout">
+          <item>
+           <widget class="QLabel" name="labelRequestedTotalTitle">
+            <property name="text">
+             <string>Tổng tiền</string>
+            </property>
+            <property name="class" stdset="0">
+             <string>metricTitle</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="labelRequestedTotalValue">
+            <property name="text">
+             <string>0 VNĐ</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+            </property>
+            <property name="class" stdset="0">
+             <string>metricValue</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelServiceOrderNotice">
+          <property name="text">
+           <string>Đơn gửi thành công sẽ có trạng thái mặc định ĐÃ GỌI.</string>
+          </property>
+          <property name="wordWrap">
+           <bool>true</bool>
+          </property>
+          <property name="class" stdset="0">
+           <string>notice</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelServiceOrderError">
+          <property name="visible">
+           <bool>false</bool>
+          </property>
+          <property name="text">
+           <string>Dịch vụ hết hàng hoặc đã ngừng bán.</string>
+          </property>
+          <property name="wordWrap">
+           <bool>true</bool>
+          </property>
+          <property name="class" stdset="0">
+           <string>error</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="serviceRequestSpacer">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="serviceDialogButtonsLayout">
+          <property name="spacing">
+           <number>10</number>
+          </property>
+          <item>
+           <widget class="QPushButton" name="btnCloseServiceOrder">
+            <property name="text">
+             <string>Đóng</string>
+            </property>
+            <property name="class" stdset="0">
+             <string>secondaryButton</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnSubmitServiceOrder">
+            <property name="text">
+             <string>Yêu cầu</string>
+            </property>
+            <property name="class" stdset="0">
+             <string>primaryButton</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

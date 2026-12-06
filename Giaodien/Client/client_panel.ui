@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ClientPanel</class>
+ <widget class="QWidget" name="ClientPanel">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>380</width>
+    <height>430</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>330</width>
+    <height>390</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Client máy trạm</string>
+  </property>
+  <layout class="QVBoxLayout" name="rootLayout">
+   <property name="spacing">
+    <number>10</number>
+   </property>
+   <property name="leftMargin">
+    <number>10</number>
+   </property>
+   <property name="topMargin">
+    <number>10</number>
+   </property>
+   <property name="rightMargin">
+    <number>10</number>
+   </property>
+   <property name="bottomMargin">
+    <number>10</number>
+   </property>
+   <item>
+    <widget class="QFrame" name="clientTitleBar">
+     <property name="class" stdset="0">
+      <string>modalHeader</string>
+     </property>
+     <layout class="QHBoxLayout" name="titleBarLayout">
+      <property name="spacing">
+       <number>6</number>
+      </property>
+      <property name="leftMargin">
+       <number>12</number>
+      </property>
+      <property name="topMargin">
+       <number>8</number>
+      </property>
+      <property name="rightMargin">
+       <number>8</number>
+      </property>
+      <property name="bottomMargin">
+       <number>8</number>
+      </property>
+      <item>
+       <layout class="QVBoxLayout" name="machineTitleLayout">
+        <property name="spacing">
+         <number>2</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="labelMachineName">
+          <property name="text">
+           <string>TENMAY</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelClientSessionStatus">
+          <property name="text">
+           <string>Chưa đăng nhập</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>headerSubtitle</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <spacer name="titleBarSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>20</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnToggleClientPanel">
+        <property name="text">
+         <string>-</string>
+        </property>
+        <property name="toolTip">
+         <string>Thu gọn hoặc mở rộng panel</string>
+        </property>
+        <property name="class" stdset="0">
+         <string>titleButton</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnClientHelp">
+        <property name="text">
+         <string>?</string>
+        </property>
+        <property name="toolTip">
+         <string>Trợ giúp</string>
+        </property>
+        <property name="class" stdset="0">
+         <string>titleButton</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnCloseClientPanel">
+        <property name="text">
+         <string>x</string>
+        </property>
+        <property name="toolTip">
+         <string>Đóng panel nếu hệ thống cho phép</string>
+        </property>
+        <property name="class" stdset="0">
+         <string>titleButton</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QFrame" name="clientPanel">
+     <layout class="QVBoxLayout" name="clientPanelLayout">
+      <property name="spacing">
+       <number>10</number>
+      </property>
+      <property name="leftMargin">
+       <number>12</number>
+      </property>
+      <property name="topMargin">
+       <number>12</number>
+      </property>
+      <property name="rightMargin">
+       <number>12</number>
+      </property>
+      <property name="bottomMargin">
+       <number>12</number>
+      </property>
+      <item>
+       <layout class="QHBoxLayout" name="languageLayout">
+        <item>
+         <widget class="QLabel" name="labelLanguage">
+          <property name="text">
+           <string>Ngôn ngữ</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>metricTitle</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QComboBox" name="comboLanguage">
+          <item>
+           <property name="text">
+            <string>Tiếng Việt</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>English</string>
+           </property>
+          </item>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QGroupBox" name="groupSessionSummary">
+        <property name="title">
+         <string>Phiên chơi hiện tại</string>
+        </property>
+        <layout class="QGridLayout" name="sessionSummaryGrid">
+         <property name="spacing">
+          <number>8</number>
+         </property>
+         <item row="0" column="0">
+          <widget class="QLabel" name="labelTotalPaymentTitle">
+           <property name="text">
+            <string>Tổng thanh toán</string>
+           </property>
+           <property name="class" stdset="0">
+            <string>metricTitle</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="labelTotalPaymentValue">
+           <property name="text">
+            <string>0 VNĐ</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+           </property>
+           <property name="class" stdset="0">
+            <string>metricValue</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="labelUsedTitle">
+           <property name="text">
+            <string>Đã sử dụng</string>
+           </property>
+           <property name="class" stdset="0">
+            <string>metricTitle</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLabel" name="labelUsedValue">
+           <property name="text">
+            <string>00:00 - 0 VNĐ</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+           </property>
+           <property name="class" stdset="0">
+            <string>metricValue</string>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="labelBalanceTitle">
+           <property name="text">
+            <string>Số dư còn lại</string>
+           </property>
+           <property name="class" stdset="0">
+            <string>metricTitle</string>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLabel" name="labelRemainingBalanceValue">
+           <property name="text">
+            <string>0 VNĐ</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+           </property>
+           <property name="class" stdset="0">
+            <string>metricValue</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="labelServiceFeeTitle">
+           <property name="text">
+            <string>Phí dịch vụ</string>
+           </property>
+           <property name="class" stdset="0">
+            <string>metricTitle</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLabel" name="labelServiceFeeValue">
+           <property name="text">
+            <string>0 VNĐ</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+           </property>
+           <property name="class" stdset="0">
+            <string>metricValue</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QProgressBar" name="progressSessionBalance">
+        <property name="minimum">
+         <number>0</number>
+        </property>
+        <property name="maximum">
+         <number>100</number>
+        </property>
+        <property name="value">
+         <number>0</number>
+        </property>
+        <property name="format">
+         <string>%p%</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelClientNotice">
+        <property name="text">
+         <string>Đăng nhập để bắt đầu phiên chơi hoặc xem số dư hiện tại.</string>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+        <property name="class" stdset="0">
+         <string>notice</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelClientError">
+        <property name="visible">
+         <bool>false</bool>
+        </property>
+        <property name="text">
+         <string>Không tải được phiên chơi hiện tại.</string>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+        <property name="class" stdset="0">
+         <string>error</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QGridLayout" name="clientActionGrid">
+        <property name="spacing">
+         <number>8</number>
+        </property>
+        <item row="0" column="0">
+         <widget class="QPushButton" name="btnOpenServiceDialog">
+          <property name="text">
+           <string>Dịch vụ</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>primaryButton</string>
+          </property>
+         </widget>
+        </item>
+        <item row="0" column="1">
+         <widget class="QPushButton" name="btnClientLogout">
+          <property name="text">
+           <string>Đăng xuất</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>secondaryButton</string>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="0">
+         <widget class="QPushButton" name="btnOpenUtilitiesDialog">
+          <property name="text">
+           <string>Tiện ích</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>secondaryButton</string>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="1">
+         <widget class="QPushButton" name="btnLockWorkstation">
+          <property name="text">
+           <string>Khóa máy</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>warningButton</string>
+          </property>
+         </widget>
+        </item>
+        <item row="2" column="0">
+         <widget class="QPushButton" name="btnOpenCustomerInfoDialog">
+          <property name="text">
+           <string>Khách hàng</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>secondaryButton</string>
+          </property>
+         </widget>
+        </item>
+        <item row="2" column="1">
+         <widget class="QPushButton" name="btnOpenChatDialog">
+          <property name="text">
+           <string>Giao tiếp</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>secondaryButton</string>
+          </property>
+         </widget>
+        </item>
+        <item row="3" column="0" colspan="2">
+         <widget class="QPushButton" name="btnClientLogin">
+          <property name="text">
+           <string>Đăng nhập</string>
+          </property>
+          <property name="class" stdset="0">
+           <string>successButton</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

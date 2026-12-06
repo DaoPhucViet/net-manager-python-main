@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ClientChatDialog</class>
+ <widget class="QDialog" name="ClientChatDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>640</width>
+    <height>520</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>520</width>
+    <height>420</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Giao tiếp</string>
+  </property>
+  <property name="modal">
+   <bool>true</bool>
+  </property>
+  <layout class="QVBoxLayout" name="chatRootLayout">
+   <property name="spacing">
+    <number>12</number>
+   </property>
+   <property name="leftMargin">
+    <number>16</number>
+   </property>
+   <property name="topMargin">
+    <number>16</number>
+   </property>
+   <property name="rightMargin">
+    <number>16</number>
+   </property>
+   <property name="bottomMargin">
+    <number>16</number>
+   </property>
+   <item>
+    <widget class="QFrame" name="chatHeaderFrame">
+     <property name="class" stdset="0">
+      <string>modalHeader</string>
+     </property>
+     <layout class="QVBoxLayout" name="chatHeaderLayout">
+      <property name="leftMargin">
+       <number>16</number>
+      </property>
+      <property name="topMargin">
+       <number>12</number>
+      </property>
+      <property name="rightMargin">
+       <number>16</number>
+      </property>
+      <property name="bottomMargin">
+       <number>12</number>
+      </property>
+      <item>
+       <widget class="QLabel" name="labelChatTitle">
+        <property name="text">
+         <string>Giao tiếp</string>
+        </property>
+        <property name="class" stdset="0">
+         <string>headerTitle</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelChatSubtitle">
+        <property name="text">
+         <string>Khách gửi tin nhắn tới nhân viên/admin</string>
+        </property>
+        <property name="class" stdset="0">
+         <string>headerSubtitle</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="chatLegendLayout">
+     <property name="spacing">
+      <number>8</number>
+     </property>
+     <item>
+      <widget class="QLabel" name="labelChatLegendClient">
+       <property name="text">
+        <string>Khách</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+       <property name="class" stdset="0">
+        <string>chatClient</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="labelChatLegendAdmin">
+       <property name="text">
+        <string>Nhân viên</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+       <property name="class" stdset="0">
+        <string>chatAdmin</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="chatLegendSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QTextEdit" name="textEditChatMessages">
+     <property name="readOnly">
+      <bool>true</bool>
+     </property>
+     <property name="placeholderText">
+      <string>Tin nhắn sẽ hiển thị tại đây.</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="labelChatEmpty">
+     <property name="text">
+      <string>Chưa có tin nhắn.</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+     <property name="class" stdset="0">
+      <string>notice</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="chatInputLayout">
+     <property name="spacing">
+      <number>10</number>
+     </property>
+     <item>
+      <widget class="QTextEdit" name="textEditChatInput">
+       <property name="maximumSize">
+        <size>
+         <width>16777215</width>
+         <height>86</height>
+        </size>
+       </property>
+       <property name="placeholderText">
+        <string>Nhập nội dung cần gửi...</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="chatSendButtonLayout">
+       <item>
+        <widget class="QPushButton" name="btnSendChatMessage">
+         <property name="minimumSize">
+          <size>
+           <width>96</width>
+           <height>44</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Gửi</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>primaryButton</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnCloseChat">
+         <property name="minimumSize">
+          <size>
+           <width>96</width>
+           <height>40</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Đóng</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>secondaryButton</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QLabel" name="labelChatSendStatus">
+     <property name="visible">
+      <bool>false</bool>
+     </property>
+     <property name="text">
+      <string>Đang gửi tin nhắn...</string>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+     <property name="class" stdset="0">
+      <string>notice</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="labelChatError">
+     <property name="visible">
+      <bool>false</bool>
+     </property>
+     <property name="text">
+      <string>Không gửi được tin nhắn. Vui lòng thử lại.</string>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+     <property name="class" stdset="0">
+      <string>error</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
