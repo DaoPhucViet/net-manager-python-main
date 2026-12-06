@@ -1,0 +1,7 @@
+{
+  "template": "workstation_detail",
+  "title": "Phiên chơi hiện tại của máy",
+  "subtitle": "Xem khách đang chơi, thời lượng và tạm tính.",
+  "primary": "Đóng",
+  "mode": "detail"
+}

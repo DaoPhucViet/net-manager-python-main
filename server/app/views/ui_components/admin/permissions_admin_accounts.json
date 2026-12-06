@@ -1,0 +1,7 @@
+{
+  "template": "permissions",
+  "title": "Phân quyền/tài khoản quản trị",
+  "subtitle": "Cấu hình vai trò và quyền thao tác.",
+  "primary": "Lưu phân quyền",
+  "mode": "form"
+}

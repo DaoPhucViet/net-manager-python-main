@@ -1,0 +1,7 @@
+{
+  "template": "session_start",
+  "title": "Bắt đầu phiên chơi",
+  "subtitle": "Chọn khách thành viên/vãng lai và máy đang TRỐNG.",
+  "primary": "Bắt đầu",
+  "mode": "form"
+}

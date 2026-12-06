@@ -1,0 +1,7 @@
+{
+  "template": "order_form",
+  "title": "Gọi món cho khách/máy",
+  "subtitle": "Tạo DONDICHVU và CHITIETDONDICHVU.",
+  "primary": "Tạo đơn",
+  "mode": "form"
+}

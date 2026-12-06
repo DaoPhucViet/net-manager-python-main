@@ -1,0 +1,7 @@
+{
+  "template": "report",
+  "title": "Báo cáo khung giờ đông khách",
+  "subtitle": "Thống kê khung giờ cao điểm.",
+  "primary": "Xem báo cáo",
+  "mode": "form"
+}

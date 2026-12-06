@@ -1,0 +1,7 @@
+{
+  "template": "workstation_detail",
+  "title": "Chi tiết máy trạm",
+  "subtitle": "Xem thông tin máy, game đã cài và phiên chơi hiện tại.",
+  "primary": "Đóng",
+  "mode": "detail"
+}

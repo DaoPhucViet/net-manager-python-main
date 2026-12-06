@@ -1,0 +1,7 @@
+{
+  "template": "order_detail",
+  "title": "Chi tiết đơn dịch vụ",
+  "subtitle": "Xem DONDICHVU và CHITIETDONDICHVU.",
+  "primary": "Đóng",
+  "mode": "detail"
+}

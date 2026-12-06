@@ -1,0 +1,7 @@
+{
+  "template": "workstation_form",
+  "title": "Thêm máy trạm",
+  "subtitle": "Tạo mới bản ghi MAYTRAM với LOAIMAY và TRANGTHAI đúng enum.",
+  "primary": "Thêm máy",
+  "mode": "form"
+}

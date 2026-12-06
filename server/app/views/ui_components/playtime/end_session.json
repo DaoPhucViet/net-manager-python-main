@@ -1,0 +1,7 @@
+{
+  "template": "session_end",
+  "title": "Kết thúc phiên chơi",
+  "subtitle": "Tính thời gian chơi, tiền giờ, dịch vụ, giảm giá và tổng tiền.",
+  "primary": "Kết thúc phiên",
+  "mode": "form"
+}

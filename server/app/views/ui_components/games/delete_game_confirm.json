@@ -1,0 +1,7 @@
+{
+  "template": "confirm_delete",
+  "title": "Xác nhận xóa game",
+  "subtitle": "Xóa game cần kiểm tra MAY_GAME liên quan.",
+  "primary": "Xóa game",
+  "mode": "form"
+}

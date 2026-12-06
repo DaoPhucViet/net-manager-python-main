@@ -1,0 +1,7 @@
+{
+  "template": "workstation_detail",
+  "title": "Game đã cài trên máy",
+  "subtitle": "Theo dõi GAME/MAY_GAME theo từng máy.",
+  "primary": "Đóng",
+  "mode": "detail"
+}

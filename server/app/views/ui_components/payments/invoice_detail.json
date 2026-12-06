@@ -1,0 +1,7 @@
+{
+  "template": "invoice_detail",
+  "title": "Chi tiết hóa đơn",
+  "subtitle": "Xem HOADON và CHITIETHOADON.",
+  "primary": "Đóng",
+  "mode": "detail"
+}

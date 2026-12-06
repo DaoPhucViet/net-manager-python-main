@@ -1,0 +1,7 @@
+{
+  "template": "report",
+  "title": "Báo cáo máy trạm",
+  "subtitle": "Thống kê thời gian sử dụng và hiệu suất máy.",
+  "primary": "Xem báo cáo",
+  "mode": "form"
+}

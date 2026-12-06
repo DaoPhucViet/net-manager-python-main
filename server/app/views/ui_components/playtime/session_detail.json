@@ -1,0 +1,7 @@
+{
+  "template": "session_detail",
+  "title": "Chi tiết phiên chơi",
+  "subtitle": "Theo dõi thời lượng realtime, tạm tính và dịch vụ trong phiên.",
+  "primary": "Đóng",
+  "mode": "detail"
+}

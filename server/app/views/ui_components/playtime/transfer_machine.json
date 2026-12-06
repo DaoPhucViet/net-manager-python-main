@@ -1,0 +1,7 @@
+{
+  "template": "session_transfer",
+  "title": "Chuyển máy",
+  "subtitle": "Chọn máy trống mới cho phiên đang chơi.",
+  "primary": "Chuyển máy",
+  "mode": "form"
+}

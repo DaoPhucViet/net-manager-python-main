@@ -1,0 +1,7 @@
+{
+  "template": "payment_confirm",
+  "title": "Xác nhận thanh toán",
+  "subtitle": "Xác nhận thanh toán hóa đơn và cập nhật trạng thái.",
+  "primary": "Thanh toán",
+  "mode": "form"
+}

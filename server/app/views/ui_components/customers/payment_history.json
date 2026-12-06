@@ -1,0 +1,7 @@
+{
+  "template": "history_table",
+  "title": "Lịch sử thanh toán",
+  "subtitle": "Xem HOADON theo khách hàng.",
+  "primary": "Đóng",
+  "mode": "detail"
+}

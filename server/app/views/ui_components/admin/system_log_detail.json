@@ -1,0 +1,7 @@
+{
+  "template": "log_detail",
+  "title": "Chi tiết nhật ký",
+  "subtitle": "Xem đầy đủ bản ghi NHATKYHETHONG.",
+  "primary": "Đóng",
+  "mode": "detail"
+}

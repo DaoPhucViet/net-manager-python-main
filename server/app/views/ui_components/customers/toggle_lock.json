@@ -1,0 +1,7 @@
+{
+  "template": "toggle_lock",
+  "title": "Khóa hoặc mở khóa khách hàng",
+  "subtitle": "Cập nhật TRANGTHAI tài khoản khách hàng.",
+  "primary": "Cập nhật trạng thái",
+  "mode": "form"
+}

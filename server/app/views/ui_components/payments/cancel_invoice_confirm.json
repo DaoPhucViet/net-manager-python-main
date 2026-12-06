@@ -1,0 +1,7 @@
+{
+  "template": "confirm_delete",
+  "title": "Hủy hóa đơn",
+  "subtitle": "Chỉ hủy hóa đơn khi trạng thái cho phép.",
+  "primary": "Hủy hóa đơn",
+  "mode": "form"
+}

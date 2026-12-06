@@ -1,0 +1,7 @@
+{
+  "template": "log_filter",
+  "title": "Lọc nhật ký hệ thống",
+  "subtitle": "Lọc theo hành động, đối tượng và thời gian.",
+  "primary": "Áp dụng lọc",
+  "mode": "form"
+}

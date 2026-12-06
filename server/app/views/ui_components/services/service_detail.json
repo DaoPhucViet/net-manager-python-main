@@ -1,0 +1,7 @@
+{
+  "template": "service_form",
+  "title": "Chi tiết dịch vụ",
+  "subtitle": "Xem thông tin DICHVU.",
+  "primary": "Đóng",
+  "mode": "detail"
+}

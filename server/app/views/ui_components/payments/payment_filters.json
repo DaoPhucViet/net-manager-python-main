@@ -1,0 +1,7 @@
+{
+  "template": "payment_filter",
+  "title": "Lọc hóa đơn",
+  "subtitle": "Lọc theo ngày, khách hàng, trạng thái và phương thức thanh toán.",
+  "primary": "Áp dụng lọc",
+  "mode": "form"
+}

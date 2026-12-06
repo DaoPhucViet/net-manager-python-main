@@ -1,0 +1,7 @@
+{
+  "template": "payment_confirm",
+  "title": "Thanh toán đơn dịch vụ",
+  "subtitle": "Xác nhận thanh toán DONDICHVU.",
+  "primary": "Thanh toán",
+  "mode": "form"
+}

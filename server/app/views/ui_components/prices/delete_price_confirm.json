@@ -1,0 +1,7 @@
+{
+  "template": "confirm_delete",
+  "title": "Xác nhận xóa khung giá",
+  "subtitle": "Xóa BANGGIA cần kiểm tra phiên chơi liên quan.",
+  "primary": "Xóa giá",
+  "mode": "form"
+}

@@ -1,0 +1,7 @@
+{
+  "template": "confirm_delete",
+  "title": "Xác nhận xóa máy",
+  "subtitle": "Xóa máy trạm chỉ nên thực hiện khi không còn phiên chơi liên quan.",
+  "primary": "Xóa máy",
+  "mode": "form"
+}
